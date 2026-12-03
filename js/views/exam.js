@@ -17,6 +17,7 @@ export default async function mount(el, [key]) {
   const LEN = examLen();
   const minutesFor = (n) => Math.round((n / fmt.paperSize) * 30);
   const saveKey = `exam:${key}:${LEN}`;
+  const lastKey = `last:${key}`;              // last finished attempt; survives starting a new one or changing length
   let ex = store.get(saveKey, null);          // {nums, perms, ans, idx, end}
   const qsAll = await load('questions');
   const byN = new Map(qsAll.map((q) => [q.n, q]));
@@ -30,7 +31,9 @@ export default async function mount(el, [key]) {
 
   const introLine = () => { const max = (LEN / fmt.paperSize) * 50, pass = Math.ceil(max * fmt.passRatio); return tx(`${LEN} questions · ${minutesFor(LEN)} minutes · pass with ${pass} of ${max} points`, `${LEN} otázek · ${minutesFor(LEN)} minut · k úspěchu ${pass} z ${max} bodů`); };
   function intro() {
+    ex = store.get(saveKey, null);
     const resume = ex && !ex.done && ex.end > Date.now();
+    const last = store.get(lastKey, null);
     const title = /^\d+$/.test(key) ? `${tx('Mock exam', 'Modelový test')} ${Number(key) + 1}` : ({ random: tx('Random exam', 'Náhodný test'), tricky: tx('Tricky questions', 'Záludné otázky'), mistakes: tx('My mistakes', 'Moje chyby') }[key] || key);
     el.innerHTML = `<div class="crumbs"><a href="#/test/theory">${esc(tx('Theory exam', 'Teoretická zkouška'))}</a> › ${esc(title)}</div>
       <div class="card result"><h1>${esc(title)}</h1>
@@ -38,9 +41,11 @@ export default async function mount(el, [key]) {
         <p class="muted">${esc(tx('You can jump between questions and change answers until you finish. The timer keeps running if you reload the page.', 'Mezi otázkami můžete přeskakovat a odpovědi měnit až do ukončení. Časovač běží dál, i když stránku obnovíte.'))}</p>
         <div class="row" style="justify-content:center">
           ${resume ? `<button class="btn pri" id="resume">${esc(tx('Resume unfinished exam', 'Pokračovat v rozpracovaném testu'))}</button>` : ''}
-          <button class="btn ${resume ? '' : 'pri'}" id="start">${esc(tx(resume ? 'Start a new one' : 'Start exam', resume ? 'Začít nový' : 'Začít test'))}</button></div></div>`;
+          <button class="btn ${resume ? '' : 'pri'}" id="start">${esc(tx(resume ? 'Start a new one' : 'Start exam', resume ? 'Začít nový' : 'Začít test'))}</button>
+          ${last ? `<button class="btn" id="review">${esc(tx('Review last attempt', 'Prohlédnout poslední pokus'))}</button>` : ''}</div></div>`;
     el.querySelector('#start').onclick = async () => { await fresh(); run(); };
     el.querySelector('#resume')?.addEventListener('click', run);
+    el.querySelector('#review')?.addEventListener('click', () => { ex = last; finish(); window.scrollTo(0, 0); });
   }
 
   function run() {
@@ -90,7 +95,7 @@ export default async function mount(el, [key]) {
     const score = got, passed = score >= passPts;
     const situationsMissed = qs.filter((q, i) => q.d === 'situations' && ex.ans[i] !== q.a).length;
     if (!ex.done) {
-      ex.done = true; store.set(saveKey, ex);
+      ex.done = true; store.set(saveKey, ex); store.set(lastKey, ex);
       const hist = store.get('exams', []);
       hist.push({ key, pts: score, max, pct: Math.round((score / max) * 100), passed, at: Date.now(), wrong: wrong.map((i) => qs[i].n) });
       store.set('exams', hist.slice(-60));
@@ -99,7 +104,7 @@ export default async function mount(el, [key]) {
       el.innerHTML = `<div class="card result"><div class="big ${passed ? 'pass' : 'fail'}">${score} / ${max}</div>
         <h2>${passed ? '✅ ' + esc(tx('Passed', 'Splněno')) : '❌ ' + esc(tx('Not passed', 'Nesplněno'))}</h2>
         <p class="muted">${esc(tx(`${qs.length - wrong.length} of ${qs.length} correct · ${passPts} points needed · ${max - score} points lost (max ${max - passPts} allowed)`, `${qs.length - wrong.length} z ${qs.length} správně · potřeba ${passPts} bodů · ztraceno ${max - score} b. (povoleno nejvýše ${max - passPts})`))}</p>
-        ${situationsMissed >= 2 * (LEN / fmt.paperSize) ? `<p class="fail"><b>${esc(tx('Traffic situations are worth 4 points each – missing too many of them fails the exam on its own.', 'Dopravní situace jsou za 4 body – příliš mnoho chyb v nich samo o sobě znamená neúspěch.'))}</b></p>` : ''}
+        ${situationsMissed >= 2 * (qs.length / fmt.paperSize) ?`<p class="fail"><b>${esc(tx('Traffic situations are worth 4 points each – missing too many of them fails the exam on its own.', 'Dopravní situace jsou za 4 body – příliš mnoho chyb v nich samo o sobě znamená neúspěch.'))}</b></p>` : ''}
         <div class="row" style="justify-content:center"><button class="btn pri" id="retry">${esc(tx('Retake', 'Opakovat'))}</button>
           <a class="btn" href="#/test/theory/mistakes">${esc(tx('Practise my mistakes', 'Procvičit chyby'))}</a><a class="btn" href="#/test/theory">${esc(tx('All tests', 'Všechny testy'))}</a></div></div>
         <h2 style="margin-top:20px">${esc(tx('By topic', 'Podle témat'))}</h2>
@@ -110,13 +115,13 @@ export default async function mount(el, [key]) {
           return `<div class="card qcard"><div class="meta"><span class="badge">${esc(topicName(q.t))}</span><span>#${q.n}</span></div>${imgTag(q)}<div class="qtext">${esc(v.q)}</div>
             <div class="opts">${p.map((oi, k) => `<div class="opt ${oi === q.a ? 'ok' : oi === ex.ans[i] ? 'bad' : ''}"><span class="l">${'ABC'[k]}</span><span>${esc(v.o[oi])}</span></div>`).join('')}</div>
             ${ex.ans[i] == null ? `<span class="badge amber">${esc(tx('not answered', 'bez odpovědi'))}</span>` : ''}</div>`; }).join('') || `<div class="empty">🎉 ${esc(tx('Perfect – no mistakes!', 'Výborně – žádné chyby!'))}</div>`}</div>`;
-      el.querySelector('#retry').onclick = () => { store.set(saveKey, null); ex = null; intro(); window.scrollTo(0, 0); };
+      el.querySelector('#retry').onclick = () => { intro(); window.scrollTo(0, 0); };
     };
     view();
   }
 
-  const render = async () => { await ensureLang(); if (!ex) return intro(); if (ex.done) return finish(); const running = el.querySelector('.examtop'); running ? run() : intro(); };
-  if (ex && ex.done) { store.set(saveKey, null); ex = null; }
+  const render = async () => { await ensureLang(); if (el.querySelector('.examtop')) return run(); if (el.querySelector('.big')) return finish(); intro(); };
+  if (ex?.done && !store.get(lastKey, null)) store.set(lastKey, ex); // attempts finished before lastKey existed
   intro();
   return { cleanup: () => clearInterval(timer), onLang: render };
 }

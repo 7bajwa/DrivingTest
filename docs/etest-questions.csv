@@ -1,0 +1,1142 @@
+﻿serial,id,pdf_page,chapter,points,answer,pictures,video,question_cs
+1,RP1401001,3,1,1,a,1,,Jaké číslo vidíte na obrázku?
+2,RP1401003,3,1,1,a,1,,Co vidíte na obrázku?
+3,RP1401004,4,1,1,a,1,,Jaká známka je na obrázku?
+4,RP1401006,4,1,1,a,1,,Co je zobrazeno na obrázku?
+5,RP2202039,5,1,1,c,1,https://etesty.md.gov.cz/mediacontent/1952,Jakou dopravní situaci byste vyhodnotili jako nejvíce nebezpečnou ?
+6,RP0606463,6,2,4,a,1,,Jako řidič auta z výhledu v dané situaci:
+7,RP0606458,7,2,4,c,1,,Jste řidičem vozidla z výhledu. Ve vyobrazené dopravní situaci:
+8,RP0605062,7,2,4,b,1,,Jako řidič automobilu z výhledu projedete touto křižovatkou:
+9,RP0605135,8,2,4,a,1,,Jste řidičem vozidla z výhledu. V jakém pořadí projedou vozidla touto křižovatkou?
+10,RP0605422,8,2,4,a,1,,"Blížíte se k místu, kde si děti hrají na chodníku. Jak se musíte zachovat?"
+11,RP0605543,9,2,4,a,1,,"Jste řidičem vozidla z výhledu. Určete, v jakém pořadí projedou vozidla touto křižovatkou:"
+12,RP1401112,9,2,4,a,1,,"Jste řidičem vozidla z výhledu. Určete, v jakém pořadí projedou vozidla vyobrazenou křižovatkou:"
+13,RP0605541,10,2,4,a,1,,"Jste řidičem vozidla z výhledu. Určete, v jakém pořadí projedou vozidla touto křižovatkou:"
+14,RP0605542,10,2,4,a,1,,"Jste řidičem vozidla z výhledu. Určete, kolikáté projede Vaše vozidlo touto křižovatkou:"
+15,RP0605042,11,2,4,b,1,,Jste řidičem vozidla z výhledu. Jaké chování očekáváte od řidiče zeleného vozidla?
+16,RP0605454,11,2,4,a,1,,Jste řidičem vozidla z výhledu. V jakém pořadí projedou vozidla vyobrazenou křižovatkou?
+17,RP0606045,12,2,4,a,1,,"Jste řidičem vozidla z výhledu. Určete, v jakém pořadí projedou vozidla touto křižovatkou:"
+18,RP0605455,13,2,4,a,1,,Jste řidičem vozidla z výhledu. V jakém pořadí projedou vozidla touto křižovatkou?
+19,RP0605087,14,2,4,c,1,,Jste řidičem vozidla z výhledu. Na vyobrazené křižovatce:
+20,RP0605198,14,2,4,a,1,,Jako řidič vozidla z výhledu:
+21,RP0604326,15,2,4,c,1,,Jak se zachováte jako řidič vozidla z výhledu?
+22,RP0604208,15,2,4,b,1,,Může řidič vozidla z výhledu vjet na železniční přejezd?
+23,RP0604212,16,2,4,a,1,,Řidič vozidla z výhledu projede vyobrazenou křižovatkou jako:
+24,RP0604231,16,2,4,b,1,,Můžete při vjíždění na tramvajový pás omezit v jízdě tramvaj?
+25,RP0605018,17,2,4,b,1,,Jste řidičem vozidla z výhledu. Na vyobrazené křižovatce:
+26,RP0605025,18,2,4,a,1,,Jedete v obci jako řidič vozidla z výhledu. Je vaší povinností umožnit autobusu vyjetí ze zastávky?
+27,RP0605064,19,2,4,a,1,,Ve vyobrazené dopravní situaci jste řidičem vozidla z výhledu. Na křižovatce:
+28,RP0605094,20,2,4,a,1,,Jste řidičem vozidla z výhledu. Na vyobrazené křižovatce:
+29,RP0605246,20,2,4,b,1,,Ve vyobrazené situaci jste řidičem vozidla z výhledu. Jak se zachováte?
+30,RP0605247,21,2,4,c,1,,Vozidla projedou křižovatkou v pořadí:
+31,RP0605493,21,2,4,a,1,,Jste řidičem vozidla z výhledu. Na vyobrazené křižovatce:
+32,RP0605514,22,2,4,c,1,,Jakou rychlostí je možno přejíždět přes tento železniční přejezd?
+33,RP0605515,22,2,4,c,1,,Jakou rychlostí je možno přejíždět přes tento železniční přejezd?
+34,RP0605518,23,2,4,a,1,,"Jste řidičem vozidla z výhledu. Určete, kolikáté projede Vaše vozidlo touto křižovatkou:"
+35,RP0605519,23,2,4,a,1,,"Jste řidičem vozidla z výhledu. Určete, v jakém pořadí projedou vozidla touto křižovatkou:"
+36,RP0605520,24,2,4,a,1,,Jste řidičem vozidla z výhledu. V jakém pořadí projedou vozidla touto křižovatkou?
+37,RP0605540,24,2,4,a,1,,"Můžete jako řidič vozidla z výhledu vjet do křižovatky před vozidlem, které ve vyobrazené situaci přijíždí zleva?"
+38,RP0606128,25,2,4,b,1,,"Jste řidičem vozidla z výhledu. Při jízdě křižovatkou, která je znázorněna na obrázku:"
+39,RP0606239,25,2,4,a,1,,Vyobrazený železniční přejezd se nachází na pozemní komunikaci mimo obec. Jakou nejvyšší rychlostí můžete jet ve vzdálenosti 50 metrů před tímto přejezdem?
+40,RP0606240,26,2,4,c,1,,"Řidič porušuje zákon, pokud přes vyobrazený železniční přejezd přejíždí:"
+41,RP0606241,26,2,4,c,1,,Vyobrazený železniční přejezd se nachází na pozemní komunikaci mimo obec. Jakou nejvyšší rychlostí smíte jet ve vzdálenosti 50 metrů před tímto přejezdem?
+42,RP0606242,27,2,4,b,1,,"Jste řidičem vozidla z výhledu. Při jízdě křižovatkou, která je znázorněna na obrázku:"
+43,RP0606243,27,2,4,a,1,,"Jakou rychlostí můžete přejet přes železniční přejezd, pokud nesvítí přerušované bílé světlo přejezdového zabezpečovacího zařízení?"
+44,RP0606306,28,2,4,b,1,,Jako řidič vozidla z výhledu máte v úmyslu po projetí křižovatkou v přímém směru zastavit 20 m od křižovatky. Smíte tak ve vyobrazené situaci učinit?
+45,RP0606311,28,2,4,b,1,,Na křižovatce nevyplývá přednost v jízdě z dopravních značek. V jakém pořadí projedou řidiči křižovatkou?
+46,RP1401140,29,2,4,c,1,,Řidič vozidla z výhledu na vyobrazené křižovatce:
+47,RP0606444,29,2,4,a,1,,Jste řidičem vozidla z výhledu. Na vyobrazené křižovatce:
+48,RP0808005,30,2,4,a,1,,"Na této frekventované pozemní komunikaci jste se zařadili do levého odbočovacího pruhu. Na křižovatce jste zjistili, že jste měli jet vpravo. Jak se zachováte?"
+49,RP0808007,31,2,4,a,1,,"Může řidič vozidla z výhledu odbočit vpravo, aniž by porušil pravidla bezpečného provozu?"
+50,RP0808008,32,2,4,a,1,,Můžete jako řidič vozidla z výhledu vjet do křižovatky?
+51,RP0808009,33,2,4,b,1,,Jak se zachováte v této situaci?
+52,RP0811002,34,2,4,b,1,,Jak se zachováte v této dopravní situaci?
+53,RP1011001,34,2,4,b,1,,Řidič vozidla z výhledu
+54,RP1011002,35,2,4,c,1,,Řidič vozidla z výhledu
+55,RP1011003,35,2,4,b,1,,Tramvaje č.1 a 2 projedou křižovatkou:
+56,RP1011009,36,2,4,c,1,,Řidič vozidla z výhledu
+57,RP1011010,36,2,4,a,1,,Řidič vozidla z výhledu
+58,RP1011011,37,2,4,b,1,,Řidič vozidla z výhledu
+59,RP1011016,37,2,4,a,1,,Jako první projede křižovatkou:
+60,RP1011027,38,2,4,c,1,,Jako poslední projede křižovatkou
+61,RP1011028,38,2,4,a,1,,Vozidlo z výhledu projede křižovatkou:
+62,RP1011043,39,2,4,b,1,,Řidič vozidla z výhledu
+63,RP1011044,39,2,4,b,1,,Řidič vozidla z výhledu
+64,RP1011045,40,2,4,b,1,,Na této křižovatce
+65,RP1102031,40,2,4,a,1,,Vozidlo z výhledu projede křižovatkou jako:
+66,RP2110005,41,2,4,c,1,,"Cyklistovi, který dává znamení o změně směru jízdy proto, aby mohl přejet z vyhrazeného jízdního pruhu pro cyklisty do průběžného pruhu, řidič jedoucí v přilehlém pruhu:"
+67,RP2110010,42,2,4,a,1,,Na uvedené křižovatce řidič vozidla z výhledu:
+68,RP2110011,43,2,4,a,1,,Řidič vozidla z výhledu hodlá na nejbližší křižovatce odbočit vpravo. Za této situace:
+69,RP2110013,43,2,4,a,1,,Řidič vozidla z výhledu se chystá odbočit vlevo. Musí dát přednost v jízdě tramvaji?
+70,RP2110016,44,2,4,b,1,,Řidič vozidla z výhledu odbočující na křižovatce vlevo:
+71,RP2110017,45,2,4,b,1,,Řidič vozidla z výhledu odbočující na křižovatce vlevo:
+72,RP2110023,46,2,4,c,1,,Řidič osobního vozidla odbočujícího ve vyobrazené situaci vlevo:
+73,RP2110024,46,2,4,a,1,,Řidič vozidla z výhledu v této dopravní situaci:
+74,RP2110026,47,2,4,a,1,,Na vyobrazeném místě musí řidič:
+75,RP2110028,47,2,4,b,1,,Řidič vozidla z výhledu je povinen v této situaci
+76,RP2110030,48,2,4,b,1,,Řidič vozidla z výhledu hodlá odbočit vlevo. V jakém pořadí projedou vozidla touto křižovatkou?
+77,RP2202006,48,2,4,b,1,,Jak se zachováte jako řidič vozidla z výhledu na následující křižovatce?
+78,RP2202007,49,2,4,a,1,,"Jak se zachováte na následující křižovatce jako řidič vozidla z výhledu, který odbočuje vlevo?"
+79,RP2202018,49,2,4,b,1,,Na vyobrazené dopravní situaci řidič osobního automobilu jedoucí v přímém směru:
+80,RP2202021,50,2,4,a,1,,Řidič vozidla z výhledu hodlá odbočit vlevo. V jakém pořadí projedou vozidla touto křižovatkou?
+81,RP2202033,50,2,4,a,1,,Řidič vozidla z výhledu:
+82,RP2202034,51,2,4,a,1,,Řidič červeného vozidla jedoucí po kruhovém objezdu:
+83,RP2202001,51,2,4,a,1,https://etesty.md.gov.cz/mediacontent/1948,Ve vyobrazené dopravní situaci řidič:
+84,RP2202002,52,2,4,b,1,https://etesty.md.gov.cz/mediacontent/1949,Řidič motorového vozidla z výhledu v dopravní situaci:
+85,RP2202003,53,2,4,c,1,https://etesty.md.gov.cz/mediacontent/1950,Jako řidič vozidla z výhledu:
+86,RP2205016,54,2,4,c,1,,Řidič vozidla z výhledu musí ve vyobrazené dopravní situaci:
+87,RP2205001,55,2,4,b,1,https://etesty.md.gov.cz/mediacontent/1977,Ve vyobrazené dopravní situaci na silnici pro motorová vozidla:
+88,RP2205002,56,2,4,a,1,https://etesty.md.gov.cz/mediacontent/1978,Ve vyobrazené dopravní situaci:
+89,RP2205003,57,2,4,c,1,https://etesty.md.gov.cz/mediacontent/1979,Pohybují-li se pomalu nebo stojí-li vozidla za sebou:
+90,RP2205004,58,2,4,a,1,https://etesty.md.gov.cz/mediacontent/1980,Ve vyobrazené dopravní situaci řidič vozidla z výhledu:
+91,RP2205005,59,2,4,c,1,https://etesty.md.gov.cz/mediacontent/1981,Ve vyobrazené dopravní situaci musí řidič vozidla z výhledu:
+92,RP2205006,60,2,4,b,1,https://etesty.md.gov.cz/mediacontent/1982,S ohledem na defenzivní způsob jízdy řidič vozidla z výhledu:
+93,RP2210001,60,2,4,c,1,https://etesty.md.gov.cz/mediacontent/1983,Vyhodnoťte nejzávažnější riziko v animaci:
+94,RP2210002,61,2,4,a,1,https://etesty.md.gov.cz/mediacontent/1984,Ve vyobrazené dopravní situaci:
+95,RP2210003,62,2,4,b,1,https://etesty.md.gov.cz/mediacontent/1985,Jaká pravidla silničního provozu musíme dodržovat v následující dopravní situaci?
+96,RP2210004,63,2,4,b,1,https://etesty.md.gov.cz/mediacontent/1986,Řidič vozidla z výhledu:
+97,RP2210005,64,2,4,b,1,https://etesty.md.gov.cz/mediacontent/1987,Ve vyobrazené dopravní situaci:
+98,RP2210006,65,2,4,c,1,https://etesty.md.gov.cz/mediacontent/1988,Ve vyobrazené dopravní situaci řidič vozidla z výhledu:
+99,RP2210007,66,2,4,b,1,https://etesty.md.gov.cz/mediacontent/1989,S ohledem na defenzivní způsob jízdy řidič vozidla z výhledu:
+100,RP2210008,67,2,4,a,1,https://etesty.md.gov.cz/mediacontent/1990,Ve vyobrazené dopravní situaci chodkyně na přechodu pro chodce
+101,RP2210009,68,2,4,c,1,https://etesty.md.gov.cz/mediacontent/1991,Dodržel řidič vozidla z výhledu bezpečnou vzdálenost pro případnou náhlou změnu jízdy nebo pád cyklisty?
+102,RP2210010,69,2,4,b,1,https://etesty.md.gov.cz/mediacontent/1992,Ve vyobrazené dopravní situaci řidič kamionu při odbočování vpravo
+103,RP2210011,70,2,4,c,1,https://etesty.md.gov.cz/mediacontent/1993,Dodržel řidič vozidla z výhledu bezpečnou vzdálenost a nejvyšší dovolenou rychlost?
+104,RP2303001,71,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2030,Řidič nákladního vozidla ve vyobrazené dopravní situaci při odbočování vpravo s ohledem na rozměry vozidla musel nejdříve vybočit ze směru své jízdy vlevo a přitom
+105,RP2303002,72,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2031,Ve vyobrazené dopravní situaci řidič osobního motorového vozidla
+106,RP2303003,73,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2032,Provedl řidič nákladního vozidla ve vyobrazené dopravní situaci odbočení vlevo bezpečně a v souladu s pravidly silničního provozu?
+107,RP2303004,74,2,4,a,1,,Řidič vozidla z výhledu ve vyobrazené křižovatce s kruhovým objezdem:
+108,RP2306001,75,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2065,Ve vyobrazené dopravní situaci řidič vozidla z výhledu
+109,RP2306003,76,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2067,Řidič vozidla z výhledu ve vyobrazené dopravní situaci
+110,RP2306006,77,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2070,Došlo ve vyobrazené dopravní situaci k porušení pravidel silničního provozu?
+111,RP2306007,78,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2071,"Jak se musí ve vyobrazené dopravní situaci zachovat řidič vozidla z výhledu v místě označeném bílou klikatou čárou na vozovce za dopravní značkou ,,Chodci”?"
+112,RP2306008,79,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2072,Ve vyobrazené dopravní situaci osoba na osobním přepravníku
+113,RP2306009,80,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2073,Porušili řidič vozidla z výhledu a řidič bílého osobního vozidla ve vyobrazené dopravní situaci při předjíždění cyklisty pravidla silničního provozu?
+114,RP2306010,81,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2074,"Musí řidič vozidla z výhledu ve vyobrazené dopravní situaci dodržet zákonem stanovený bezpečný boční odstup nejméně 1,5 m od cyklisty?"
+115,RP2306011,82,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2075,Vyhodnoťte nejzávažnější riziko v ukázce
+116,RP2306002,82,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2076,Nevidomý chodec signalizuje úmysl přejít vozovku
+117,RP2403036,83,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2145,Zachoval se řidič vozidla z výhledu při zařazování do průběžného jízdního pruhu správně?
+118,RP2403037,84,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2146,Ve vyobrazené dopravní situaci řidič vozidla jedoucí v průběžném jízdním pruhu:
+119,RP2403039,85,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2148,Dodržel řidič vozidla z výhledu v ukázce dostatečnou bezpečnou vzdálenost od před ním jedoucího vozidla?
+120,RP2403040,86,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2149,Jak se zachováte jako řidič vozidla z výhledu v ukázce v úseku s vyznačenými šipkami na vozovce?
+121,RP2403041,87,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2150,Jak se jako řidič vozidla z výhledu zachovám ve vyobrazené dopravní situaci s ohledem na zásady bezpečné a defenzivní jízdy?
+122,RP2403042,88,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2151,K jakému porušení silničních pravidel ve vyobrazené dopravní situaci došlo?
+123,RP2403043,89,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2152,K jakému porušení silničních pravidel došlo ve vyobrazené dopravní situaci?
+124,RP2403044,90,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2153,Musí ve vyobrazené dopravní situaci řidič vozidla z výhledu zastavit vozidlo před jednokolejným železničním přejezdem?
+125,RP2403045,91,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2154,Jako řidič vozidla z výhledu:
+126,RP2407001,92,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2155,"Musí řidič vozidla z výhledu sledovat i situaci vpravo, v místě podélně zaparkovaných vozidel?"
+127,RP2407002,93,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2156,Cyklista starší 10 let ve vyobrazené dopravní situaci:
+128,RP2407003,94,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2157,"Jak se zachoval řidič oranžového vozidla ve vyobrazené dopravní situaci, přijíždějící k železničnímu přejezdu, před kterým je umístěna dopravní značka “Stůj, dej přednost v jízdě!”?"
+129,RP2407004,95,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2158,Ve vyobrazené dopravní situaci:
+130,RP2407005,96,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2159,Dodrželi řidiči vozidel odbočující na křižovatce vlevo pravidla provozu?
+131,RP2407006,97,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2160,Řidič černého vozidla:
+132,RP2407007,97,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2161,Dodržel řidič bílého vozidla pravidla silničního provozu?
+133,RP2407008,98,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2162,Řidič vozidla z výhledu na křižovatce:
+134,RP2407009,98,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2163,Řidič zeleného vozidla v dané dopravní situaci:
+135,RP2407010,99,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2164,Došlo ve vyobrazené dopravní situaci k porušení pravidel silničního provozu?
+136,RP2509006,100,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2203,Ve vyobrazené situaci řidič oranžového vozidla při předjíždění cyklistů:
+137,RP2509007,100,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2204,Ve vyobrazené dopravní situaci řidič oranžového vozidla při předjíždění cyklistů:
+138,RP2509008,101,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2205,Řidič vozidla jedoucí jednosměrnou pozemní komunikací podél zaparkovaných vozidel:
+139,RP2509009,102,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2206,Ve vyobrazené dopravní situaci v souladu s pravidly silničního provozu:
+140,RP2509010,103,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2207,Musí řidič vozidla jedoucího v levém jízdním pruhu ve vyobrazené dopravní situaci zastavit vozidlo před přechodem pro chodce?
+141,RP2509011,104,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2208,"Co může očekávat řidič vozidla z výhledu v místě, kde je na vozovce ve vyobrazené dopravní situaci vyznačena bílá klikatá čára?"
+142,RP2509012,105,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2209,Ve vyobrazené dopravní situaci:
+143,RP2509013,106,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2210,Musí řidič vozidla z výhledu v ukázce při výjezdu z kruhového objezdu zastavit vozidlo před přechodem pro chodce a umožnit chodkyni přejít vozovku?
+144,RP2509014,107,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2211,Ve vyobrazené dopravní situaci řidič vozidla z výhledu:
+145,RP2509015,108,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2212,Ve vyobrazené dopravní situaci:
+146,RP2509016,109,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2213,Mohl řidič vozidla z výhledu ve vyobrazené dopravní situaci očekávat pohyb chodců na krajnici nebo na okraji vozovky?
+147,RP2509017,110,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2214,"Mohl by řidič vozidla z výhledu ve vyobrazené dopravní situaci zastavit u chodníku ve vyhrazeném jízdním pruhu pro cyklisty, z důvodu vystoupení spolujezdce?"
+148,RP2509018,111,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2215,Řidič motorového vozidla z výhledu při odbočování vpravo:
+149,RP2509019,112,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2216,Ve vyobrazené dopravní situaci řidič vozidla z výhledu:
+150,RP2509020,113,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2217,Mohl řidič vozidla z výhledu ve vyobrazené dopravní situaci předjet jezdce na koloběžce?
+151,RP2509021,114,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2218,Jezdec na koloběžce ve vyobrazené dopravní situaci:
+152,RP2509022,115,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2219,Ve vyobrazené dopravní situaci:
+153,RP2509023,116,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2220,Ve vyobrazené dopravní situaci cyklista na jízdním kole:
+154,RP2509024,117,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2221,Při předjíždění cyklisty ve vyobrazené dopravní situaci řidič oranžového vozidla:
+155,RP2509025,118,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2222,Ve vyobrazené dopravní situaci:
+156,RP2509026,119,2,4,b,1,https://etesty.md.gov.cz/mediacontent/2223,Ve vyobrazené dopravní situaci:
+157,RP2509027,120,2,4,a,1,https://etesty.md.gov.cz/mediacontent/2224,Ve vyobrazené dopravní situaci řidič při jízdě podél zaparkovaných vozidel:
+158,RP2509028,121,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2225,Které z vyobrazených rizik je nejzávažnější:
+159,RP2509029,122,2,4,c,1,https://etesty.md.gov.cz/mediacontent/2226,Řidič přijíždějící k zastávce autobusu:
+160,RP1401115,123,3,1,a,1,,Tato dopravní značka:
+161,RP0606460,124,3,1,a,1,,"V situaci na obrázku musí řidič při řízení zohlednit, že:"
+162,RP0606251,124,3,1,b,1,,Tato dopravní značka:
+163,RP1601008,125,3,1,c,3,,Která z vyobrazených dopravních značek neupravuje přednost.
+164,RP1601009,125,3,1,c,3,,Která z vyobrazených dopravních značek neupravuje přednost.
+165,RP1601010,126,3,1,b,3,,Která z vyobrazených dopravních značek neupravuje přednost.
+166,RP1401123,126,3,1,c,1,,Tato dopravní značka označuje:
+167,RP1401116,127,3,1,b,1,,"Jak se zachováte v místě, kde je tato výstražná dopravní značka?"
+168,RP0605072,127,3,1,a,1,,Vyobrazená dopravní značka:
+169,RP1401117,128,3,1,a,1,,Tato dopravní značka:
+170,RP1401118,128,3,1,a,1,,Tato výstražná dopravní značka upozorňuje řidiče:
+171,RP1401119,129,3,1,a,1,,Tato výstražná dopravní značka:
+172,RP1401120,129,3,1,a,1,,Tato dopravní značka:
+173,RP1401121,130,3,1,a,1,,Tato dopravní značka:
+174,RP0606263,131,3,1,a,1,,Za nejbližší svislou dopravní značkou jako řidič vozidla z výhledu:
+175,RP0606259,131,3,1,a,1,,V úseku za touto dopravní značkou:
+176,RP0606260,132,3,1,a,1,,V úseku za touto dopravní značkou:
+177,RP0606261,132,3,1,a,1,,V úseku za touto dopravní značkou:
+178,RP0606262,133,3,1,a,1,,Za vyobrazenou dvojicí dopravních značek:
+179,RP1401059,134,3,1,a,1,,Tato značka upozorňuje na:
+180,RP0606454,134,3,1,a,1,,Za touto dopravní značkou:
+181,RP1401058,135,3,1,a,1,,Ve vyobrazené situaci:
+182,RP0606452,135,3,1,a,1,,Lze za nejbližší dopravní značkou zastavit za účelem neprodleného vystoupení přepravovaných osob?
+183,RP0606453,136,3,1,a,1,,Za touto dopravní značkou:
+184,RP0606265,136,3,1,a,1,,"Pokud jako řidič vidíte na vozovce tento symbol, musíte:"
+185,RP0606266,137,3,1,b,1,,Na vyobrazené křižovatce musíte jako řidič vozidla z výhledu:
+186,RP0606264,137,3,1,a,1,,Za touto dopravní značkou smíte jet rychlostí:
+187,RP1401032,138,3,1,a,1,,Za touto dopravní značkou řidič:
+188,RP1401034,139,3,1,a,1,,Řidič vozidla z výhledu:
+189,RP1601017,139,3,1,a,3,,"Vyberte dopravní značku ""Nejnižší dovolená rychlost"", která řidiči přikazuje, pokud to ostatní okolnosti provozu na pozemních komunikacích dovolují, jet nejméně rychlostí vyjádřenou na značce číslem v kilometrech za hodinu."
+190,RP1401033,140,3,1,a,1,,Tato dopravní značka:
+191,RP1401035,141,3,1,a,1,,Tato dopravní značka upozorňuje:
+192,RP1401036,142,3,1,a,1,,Tato dopravní značka:
+193,RP1401037,143,3,1,a,1,,Tato dopravní značka:
+194,RP1401083,144,3,1,a,1,,Tato dopravní značka:
+195,RP1401082,145,3,1,a,1,,Tato dopravní značka:
+196,RP1401047,146,3,1,a,1,,Tato dopravní značka:
+197,RP1401048,147,3,1,a,1,,Tato dopravní značka:
+198,RP1401049,148,3,1,a,1,,Tato dopravní značka:
+199,RP1401050,149,3,1,a,1,,Tato dopravní značka:
+200,RP1401051,150,3,1,a,1,,Tato dopravní značka:
+201,RP1401052,151,3,1,a,1,,Tato dopravní značka upozorňuje na místo nebo úsek pozemní komunikace:
+202,RP1401053,152,3,1,a,1,,"Tato dopravní značka upozorňuje na místo nebo úsek pozemní komunikace, kde:"
+203,RP1401054,153,3,1,a,1,,"Tato dopravní značka upozorňuje na místo nebo úsek pozemní komunikace, kde:"
+204,RP1401055,154,3,1,a,1,,Tato dopravní značka upozorňuje na:
+205,RP1401056,155,3,1,a,1,,Tato dopravní značka:
+206,RP1401057,156,3,1,a,1,,Tato výstražná dopravní značka:
+207,RP1401038,157,3,1,a,1,,Tato dopravní značka:
+208,RP1401039,157,3,1,a,1,,Tato dopravní značka:
+209,RP1401040,158,3,1,a,1,,Tato dopravní značka:
+210,RP1401041,158,3,1,a,1,,Tato dopravní značka:
+211,RP1401042,159,3,1,a,1,,Tato dopravní značka:
+212,RP1401043,160,3,1,a,1,,Tato dopravní značka:
+213,RP1401044,160,3,1,a,1,,Tato dopravní značka:
+214,RP1401045,161,3,1,a,1,,Tato dopravní značka:
+215,RP1401046,161,3,1,a,1,,Tato dopravní značka:
+216,RP1401077,162,3,1,b,1,,Tato dopravní značka:
+217,RP1401078,162,3,1,a,1,,Tato dopravní značka:
+218,RP1401079,163,3,1,b,1,,Tato dopravní značka:
+219,RP1401080,163,3,1,a,1,,Tato dopravní značka:
+220,RP1401076,164,3,1,a,1,,Zákaz vjezdu podle vyobrazené dopravní značky platí pro:
+221,RP1401074,164,3,1,a,1,,Tato dopravní značka:
+222,RP1401075,165,3,1,a,1,,Tato dopravní značka zakazuje:
+223,RP1401072,165,3,1,a,1,,"Tato dopravní značka zakazuje vjezd vozidel, jejichž:"
+224,RP1401073,166,3,1,a,1,,Tato dopravní značka:
+225,RP1401070,166,3,1,a,1,,Tato dopravní značka:
+226,RP1401071,167,3,1,a,1,,Tato dopravní značka:
+227,RP1401067,167,3,1,a,1,,Tato značka:
+228,RP1401068,168,3,1,a,1,,Tato dopravní značka:
+229,RP1401069,168,3,1,a,1,,Tato dopravní značka:
+230,RP1401062,169,3,1,a,1,,Tato dopravní značka:
+231,RP1401063,170,3,1,b,1,,Tato značka:
+232,RP1401064,171,3,1,a,1,,Tato dopravní značka:
+233,RP1401065,172,3,1,a,1,,Tato dopravní značka:
+234,RP1401066,173,3,1,a,1,,Tato dopravní značka:
+235,RP1601003,173,3,1,c,3,,"Která značka upozorňuje na práci na pozemní komunikaci nebo v jejím bezprostředním okolí, která by mohla ohrozit bezpečnost provozu na pozemních komunikacích nebo při níž by mohli být provozem ohroženi pracovníci tuto činnost vykonávající.?"
+236,RP1601011,174,3,1,b,3,,Která značka nepatří do skupiny značek výstražných?
+237,RP1401060,174,3,1,c,3,,Která z vyobrazených dopravních značek nepatří do značek upravujících přednost?
+238,RP0606002,175,3,1,a,3,,Která z těchto dopravních značek zakazuje zastavení?
+239,RP1401061,175,3,1,a,1,,Označte správný význam značky:
+240,RP1601004,176,3,1,a,1,,S čím musíte počítat v místě označeném touto dopravní značkou?
+241,RP1601005,176,3,1,a,1,,Co vám říká tato dopravní značka?
+242,RP1601006,177,3,1,a,1,,Co vám říká tato dopravní značka?
+243,RP1401021,177,3,1,b,1,,Tato dopravní značka:
+244,RP0605234,178,3,1,b,1,,Co znamená tato dopravní značka?
+245,RP1401022,178,3,1,b,1,,Tato dopravní značka řidiče:
+246,RP0605318,179,3,1,c,1,,"Dopravní značka ""Jednosměrný provoz"" vymezuje úsek komunikace, kde je zakázáno:"
+247,RP1401024,180,3,1,b,1,,Tato značka:
+248,RP1401027,181,3,1,a,1,,Tato dopravní značka:
+249,RP1401028,181,3,1,a,1,,Tato dopravní značka:
+250,RP1401029,182,3,1,a,1,,Tato dopravní značka:
+251,RP1401025,183,3,1,a,1,,Tato dopravní značka:
+252,RP1401026,184,3,1,a,1,,Tato dopravní značka:
+253,RP1401016,184,3,1,a,3,,"Která z vyobrazených dodatkových tabulek vyznačuje úsek platnosti dopravní značky, pod kterou je umístěna:"
+254,RP0605331,185,3,1,a,3,,Která z vyobrazených dopravních značek označuje hlavní pozemní komunikaci.
+255,RP0605304,185,3,1,c,3,,"Která z vyobrazených dodatkových tabulek vyznačuje směr k místu, ke kterému se vztahuje dopravní značka, pod kterou je tato tabulka umístěna:"
+256,RP1401018,186,3,1,c,3,,Která z vyobrazených dopravních značek zakazuje řidiči jet rychlostí 40 km/h:
+257,RP1401092,186,3,1,a,1,,Tato značka:
+258,RP1401093,187,3,1,a,1,,Tato dopravní značka upozorňuje na:
+259,RP1401091,187,3,1,a,1,,Tato značka znamená:
+260,RP1401089,188,3,1,a,1,,Tato výstražná dopravní značka upozorňuje na:
+261,RP1401087,188,3,1,b,1,,Tato značka:
+262,RP1401088,189,3,1,a,1,,Tato značka zakazuje vjezd:
+263,RP1401085,189,3,1,c,1,,Tato značka upozorňuje řidiče:
+264,RP1401086,190,3,1,a,1,,Tato dopravní značka znamená:
+265,RP1401100,190,3,1,b,1,,Tato dopravní značka znamená:
+266,RP1401101,191,3,1,c,1,,Tato dopravní značka upozorňuje:
+267,RP1401110,191,3,1,b,3,,"Vyberte dopravní značku, která řidiče upozorňuje na místo, kde je provoz na pozemní komunikaci řízen světelnými signály, které by řidič jinak neočekával, nebo které nejsou s ohledem na místní podmínky viditelné z dostatečné vzdálenosti. :"
+268,RP1401102,192,3,1,a,1,,Zákaz vjezdu vyplývající z vyobrazené dopravní značky platí pro:
+269,RP1601012,192,3,1,b,1,,"Jestliže je vyobrazená dopravní značka umístěna na pozemní komunikaci u křižovatky a není doplněna vodorovnou příčnou čárou souvislou s nápisem ""STOP"":"
+270,RP0606448,193,3,1,a,1,,Tímto směrovým sloupkem může být:
+271,RP1401160,193,3,1,a,1,,Tato dopravní značka upozorňuje účastníky provozu na pozemních komunikacích:
+272,RP1401157,194,3,1,a,1,,Tato značka:
+273,RP1401166,194,3,1,a,1,,Tato značka:
+274,RP1401161,195,3,1,a,1,,Tato dopravní značka zakazuje vjezd vozidlům:
+275,RP1401162,195,3,1,a,1,,Tato dopravní značka:
+276,RP0606209,196,3,1,b,1,,Tato dopravní značka zakazuje vjezd:
+277,RP1401163,196,3,1,a,1,,Vyobrazená dopravní značka zakazuje vjezd:
+278,RP1401150,197,3,1,a,1,,Tato značka:
+279,RP0606211,197,3,1,a,1,,Do úseku pozemní komunikace označeného touto dopravní značkou je dovoleno vjet:
+280,RP1401149,198,3,1,a,1,,V úseku pozemní komunikace označeném touto dopravní značkou:
+281,RP1401148,198,3,1,b,1,,Tato značka upozorňuje na:
+282,RP0606221,199,3,1,a,1,,Tato dopravní značka zakazuje:
+283,RP1401144,199,3,1,b,3,,"Vyberte dopravní značku, která označuje konec úseku pozemní komunikace s nejnižší dovolenou rychlostí:"
+284,RP0606219,200,3,1,a,1,,Řidič vozidla z výhledu je upozorňován:
+285,RP0606247,200,3,1,a,1,,Na křižovatce označené touto dopravní značkou:
+286,RP0606304,201,3,1,b,1,,Za nejbližší dopravní značkou v daném případě:
+287,RP0606312,201,3,1,a,1,,"Dopravní značka, kterou vidíte jako nejbližší, znamená:"
+288,RP0606318,202,3,1,a,1,,Řidič vozidla z výhledu na nejbližší křižovatce za první dopravní značkou:
+289,RP0606319,202,3,1,b,1,,Nejbližší dopravní značka:
+290,RP0606337,203,3,1,a,1,,Za touto dopravní značkou smíte jet rychlostí:
+291,RP0606387,203,3,1,b,1,,Tento směrový sloupek:
+292,RP0606388,204,3,1,b,1,,Lze před nejbližší dopravní značkou zastavit za účelem neprodleného vyložení nákladu?
+293,RP1401139,204,3,1,a,1,,Za první skupinou dopravních značek:
+294,RP1401137,205,3,1,a,1,,Zákaz vjezdu podle vyobrazené dopravní značky platí pro:
+295,RP1401125,205,3,1,a,1,,Tato značka zakazuje vjezd:
+296,RP1401126,206,3,1,a,1,,Tato značka označuje:
+297,RP1401127,206,3,1,a,1,,Vyobrazená dopravní značka:
+298,RP1601007,207,3,1,c,3,,"Která z vyobrazených dopravních značek upozorňuje na práci na pozemní komunikaci nebo v jejím bezprostředním okolí, která by mohla ohrozit bezpečnost provozu na pozemních komunikacích nebo při níž by mohli být provozem ohroženi pracovníci tuto činnost vykonávající.?"
+299,RP1512002,207,3,1,b,1,,Tato dopravní značka:
+300,RP1401130,208,3,1,a,1,,Na tomto místě může zastavit a stát:
+301,RP1401128,208,3,1,b,3,,"Vyberte dopravní značku, která řidiče upozorňuje na místo, kde je provoz na pozemní komunikaci řízen světelnými signály, které by řidič jinak neočekával, nebo které nejsou s ohledem na místní podmínky viditelné z dostatečné vzdálenosti:"
+302,RP1401129,209,3,1,a,3,,"Která z vyobrazených dopravních značek neumožňuje řidiči, pokud to ostatní okolnosti provozu na pozemních komunikacích dovolují, jet rychlostí 25 km/h :"
+303,RP1401014,209,3,1,a,1,,Tato dopravní značka upozorňuje na:
+304,RP0812002,210,3,1,a,1,,Řidič vozidla z výhledu:
+305,RP0812003,210,3,1,a,1,,Řidič vozidla z výhledu:
+306,RP1006009,211,3,1,b,1,,Na obrázku není znázorněna dopravní značka:
+307,RP1104007,211,3,1,c,1,,Tato značka upozorňuje:
+308,RP1512004,212,3,1,c,1,,Tato výstražná dopravní značka:
+309,RP1601015,212,3,1,b,1,,Tato dopravní značka upravuje:
+310,RP1601018,213,3,1,a,3,,"Která z vyobrazených dopravních značek neumožňuje řidiči, pokud si to nevynutí ostatní okolnosti provozu na pozemních komunikacích, jet rychlostí 25 km/h:"
+311,RP2110002,213,3,1,b,0,,Platnost zónových dopravních značek:
+312,RP2110003,213,3,1,a,3,,"Které směrové sloupky označují úsek pozemní komunikace, kde hrozí zvýšené nebezpečí námrazy:"
+313,RP2110006,214,3,1,c,1,,Tato dopravní značka označuje:
+314,RP2110007,214,3,1,a,1,,Toto označení:
+315,RP2110008,215,3,1,a,1,,Do oblasti za těmito dopravními značkami:
+316,RP2110012,215,3,1,a,1,,"Smí řidič motorového vozidla, který není držitelem platného parkovacího oprávnění pro danou oblast, zaparkovat za touto dopravní značkou v sobotu v poledne?"
+317,RP2110015,216,3,1,a,1,,Tato dopravní značka:
+318,RP2110018,216,3,1,a,1,,Jakou rychlostí můžete jet v obci jako řidič osobního automobilu z výhledu na vyobrazené situaci za nejbližší informativní značkou zónovou
+319,RP2110019,217,3,1,c,1,,Co znázorňuje vodorovná dopravní značka na obrázku?
+320,RP2110020,217,3,1,b,1,,Ve zřízeném prostoru pro cyklisty na křižovatce se světelnými signály se mohou řadit pouze:
+321,RP2110021,218,3,1,b,1,,Co znázorňuje vodorovná dopravní značka na obrázku?
+322,RP2110022,218,3,1,b,1,,"V úseku pozemní komunikace, který následuje za touto svislou dopravní značkou, jako řidič motorového vozidla"
+323,RP2110027,219,3,1,b,1,,Ve vyobrazené situaci řidič vozidla z výhledu vpravo:
+324,RP2110031,219,3,1,b,1,,Za vyobrazenou dopravní značkou se můžete jako řidič motorového vozidla setkat
+325,RP2110032,220,3,1,c,1,,S čím jako řidič motorového vozidla musíte počítat v místech označených touto vodorovnou dopravní značkou?
+326,RP2110033,220,3,1,a,1,,Co znázorňuje tato informativní směrová značka?
+327,RP2110034,221,3,1,b,1,,"Do úseku pozemní komunikace za touto dopravní značkou můžete jako řidič motorového vozidla s maximální přípustnou hmotností nepřevyšující 3500 kg, jet jen v případě, že použijete zimní pneumatiky s hloubkou dezénu hlavních dezénových drážek nebo zářezů nejméně"
+328,RP2202004,222,3,1,b,1,,Vyobrazený směrový sloupek:
+329,RP2202005,222,3,1,b,1,,Řidič osobního automobilu na nejbližší křižovatce:
+330,RP2202008,223,3,1,c,1,,Tato dopravní značka:
+331,RP2202011,223,3,1,a,1,,Od místa vyobrazených dopravních značek platí že:
+332,RP2202013,224,3,1,a,1,,"Může řidič vjet do prostoru označeného vodorovnou dopravní značkou ""Žluté zkřížené čáry"", pokud mu dopravní situace za touto plochou neumožňuje pokračovat v jízdě?"
+333,RP2202014,224,3,1,a,1,,"Jak může být ukončena platnost svislé dopravní značky B 20a ""Nejvyšší dovolená rychlost""?"
+334,RP2202020,225,3,1,b,1,,Řidič vozidla z výhledu na vyobrazené křižovatce může:
+335,RP2202022,225,3,1,b,1,,Na nejbližší křižovatce řidič osobního vozidla z výhledu:
+336,RP2202023,226,3,1,a,1,,Řidič vozidla z výhledu se:
+337,RP2202024,226,3,1,b,1,,Vyobrazená dopravní situace upozorňuje řidiče na:
+338,RP2202029,227,3,1,b,1,,Tato svislá dopravní značka upozorňuje řidiče na:
+339,RP2202030,227,3,1,c,1,,Tato svislá dopravní značka upozorňuje:
+340,RP2202031,228,3,1,b,1,,Může řidič přes tuto vodorovnou dopravní značku odbočit vlevo k najetí na parkoviště u obchodního domu?
+341,RP2202032,228,3,1,a,1,,Může řidič přes tuto vodorovnou dopravní značku odbočit vlevo k najetí do garáže u rodinného domu?
+342,RP2202038,229,3,1,c,1,,"Platnost přenosné dopravní značky ""Nejvyšší dovolená rychlost"" umístěná na vozidle, které označuje pohyblivé pracoviště tvořené pomalu se pohybujícím vozidlem nebo skupinou vozidel, končí:"
+343,RP2205007,230,3,1,a,1,,Dopravní značka na obrázku pro řidiče znamená:
+344,RP2205009,231,3,1,c,1,,"Řidič vozidla z výhledu, který hodlá jet do centra Prahy:"
+345,RP2205011,231,3,1,c,1,,Vyobrazenou dopravní značkou může být ukončena platnost:
+346,RP2205012,232,3,1,a,1,,"Může řidič projet úsekem označeným vyobrazenou dopravní značkou ""Jiný zákaz"",když si chce zkrátit cestu nebo objet komplikovanou dopravní situaci?"
+347,RP2205013,232,3,1,b,1,,Tato dopravní značka:
+348,RP2205014,233,3,1,a,1,,Speciální označení osoby nevidomé je:
+349,RP2205021,233,3,1,a,1,,Tato svislá dopravní značka upozorňuje řidiče na:
+350,RP2205022,234,3,1,b,1,,Řidič osobního vozidla z výhledu ve vyobrazené dopravní situaci:
+351,RP2205025,234,3,1,a,1,,Signál dvou vedle sebe umístěných střídavě přerušovaných červených světel ve vyobrazené dopravní situaci znamená pro řidiče modrého vozidla:
+352,RP2205026,235,3,1,a,1,,Tato dopravní značka upozorňuje řidiče na:
+353,RP2205027,235,3,1,c,1,,Řidič vozidla z výhledu je upozorňován:
+354,RP2205028,236,3,1,a,1,,Tato dopravní značka:
+355,RP2205029,236,3,1,a,1,,Tato dopravní značka upozorňuje na:
+356,RP2205032,237,3,1,b,1,,Řidič vozidla z výhledu v následujícím úseku:
+357,RP2210015,237,3,1,c,1,,Tato svislá dopravní značka označuje:
+358,RP2210035,238,3,1,a,1,,Řidič vozidla z výhledu pokračující v přímém směru:
+359,RP2303005,239,3,1,a,1,,Sestava jednotlivých šipek umístěných za sebou upozorňuje řidiče vozidla z výhledu:
+360,RP2303007,239,3,1,c,1,,"Značka informuje o zákazu vjezdu, který za nejbližší křižovatkou platí v přímém směru pro:"
+361,RP2303010,240,3,1,a,1,,Tato dopravní značka:
+362,RP2303022,240,3,1,c,1,,"Smí do takto označeného úseku (na most), vjet řidič osobního automobilu délky 5 m s obytným přívěsem délky 6 m?"
+363,RP2303023,241,3,1,c,1,,Řidič nákladního automobilu z výhledu s nejvyšší povolenou hmotností 3 300 kg s přípojným vozidlem s nejvyšší povolenou hmotností 2 000 kg:
+364,RP2303031,242,3,1,b,1,,"Řidič vozidla z výhledu smí vjet do levého jízdního pruhu, pokud:"
+365,RP2403008,242,3,1,c,1,,Vyberte správný význam vyobrazeného dopravního značení:
+366,RP2403022,243,3,1,b,1,,Tato dopravní značka označuje oblast:
+367,RP2403023,243,3,1,a,1,,Jak se musí zachovat řidič v úseku za vyobrazenou dopravní značkou?
+368,RP2403024,244,3,1,a,1,,Co vyznačuje vyobrazená dopravní značka?
+369,RP2403025,244,3,1,b,1,,Jaká pravidla silničního provozu musíte dodržovat mimo zónu označenou vyobrazenou dopravní značkou?
+370,RP2403026,245,3,1,c,1,,Co vyznačuje vyobrazená dopravní značka?
+371,RP2403027,245,3,1,a,1,,Tato dopravní značka:
+372,RP2403028,246,3,1,b,1,,Jaký je význam vyobrazené dopravní značky?
+373,RP2407011,246,3,1,a,1,,Vyobrazený směrový sloupek:
+374,RP2407012,247,3,1,b,1,,"Jak se zachová řidič v případě, že vyjíždí z komunikace označené vyobrazenými sloupky?"
+375,RP2407015,247,3,1,b,1,,Řidič nákladního automobilu:
+376,RP2407016,248,3,1,a,1,,Řidič motocyklu na nejbližší křižovatce:
+377,RP2407021,248,3,1,a,1,,Jak se má zachovat řidič motocyklu ve vyobrazené dopravní situaci?
+378,RP2407025,249,3,1,c,1,,Může se motocyklista zařadit před světelnou křižovatkou do prostoru vyznačeného vodorovnou dopravní značkou?
+379,RP2407031,249,3,1,b,1,,Jaký je význam vyobrazené dopravní značky:
+380,RP2407033,250,3,1,a,1,,Řidič autobusu:
+381,RP2407035,250,3,1,b,1,,Do úseku pozemní komunikace za vyobrazenou dopravní značkou:
+382,RP1401114,251,4,2,a,0,,Nemotorové vozidlo je:
+383,RP0606465,251,4,2,a,0,,Zastavit s vozidlem ve druhé řadě můžete jen tehdy:
+384,RP0606466,251,4,2,c,0,,Připojovací pruh je:
+385,RP0606468,252,4,2,a,1,,Je-li pro zařazování do průběžného jízdního pruhu zřízen připojovací pruh:
+386,RP1401113,252,4,2,b,0,,Řidič motorového vozidla o maximální přípustné hmotnosti nepřevyšující 3 500 kg a autobusu smí jet:
+387,RP0606253,252,4,2,a,0,,"Řidič nesmí připustit, aby počet přepravovaných osob starších 12 let překročil:"
+388,RP0606461,253,4,2,c,1,,Řidič vozidla z výhledu:
+389,RP0606462,253,4,2,b,1,,"Jízdní pruh, do kterého hodlá přejet řidič vozidla z výhledu, se nazývá:"
+390,RP0606047,254,4,2,a,1,,Odbočují-li řidiči protijedoucích vozidel vlevo:
+391,RP0606464,254,4,2,c,0,,Předjíždí se:
+392,RP0606457,255,4,2,b,1,,Řidič vozidla z výhledu:
+393,RP0606257,255,4,2,b,1,,Smíte jako řidič vozidla z výhledu v dané situaci vjet na tento železniční přejezd?
+394,RP0606254,256,4,2,a,1,,Chodec smí vstoupit na přechod pro chodce:
+395,RP0604257,256,4,2,a,0,,"Autobus s označením ""Označení autobusu přepravujícího děti"" zastavil v označené zastávce. Řidič vozidla, které jede za ním:"
+396,RP0604258,256,4,2,a,0,,Na pozemní komunikaci objíždí vozidlo překážku. Musí jeho řidič dávat znamení o změně směru své jízdy?
+397,RP0604263,256,4,2,a,0,,Po předjetí jiného vozidla máte v úmyslu se zařadit před toto vozidlo. Musíte dávat znamení o změně směru jízdy?
+398,RP0604264,257,4,2,a,0,,"V tunelu došlo k poruše motorového vozidla, které se stalo nepojízdným. Jako řidič takového vozidla nesmíte:"
+399,RP0604270,257,4,2,a,0,,"Zapnutím výstražného světelného znamení dává řidič upozornění, pokud:"
+400,RP0604291,257,4,2,b,0,,"Za vozidlem hromadné dopravy osob, které zastavilo v obci v zastávce bez nástupního ostrůvku nebo bez nástupiště na zvýšeném tramvajovém pásu, musí řidič jiného vozidla:"
+401,RP0604295,257,4,2,a,0,,Řidič nesmí překročit:
+402,RP0604298,257,4,2,a,0,,"Řidič vozidla, který nehodlá nebo nemůže projet podél tramvaje vpravo:"
+403,RP0604304,258,4,2,c,0,,"Řidič vozidla, které zastavilo nebo stálo a opět vyjíždí od okraje pozemní komunikace nebo od chodníku:"
+404,RP0604308,258,4,2,b,0,,Řidič motorového vozidla smí dávat světelné výstražné znamení krátkým přerušovaným rozsvícením dálkových světel nebo přepínáním potkávacích a dálkových světel:
+405,RP0604312,258,4,2,a,0,,Řidič při vyjíždění z kruhového objezdu:
+406,RP0604313,258,4,2,b,0,,Řidič vjíždějící z účelové pozemní komunikace na jinou pozemní komunikaci:
+407,RP0604314,259,4,2,a,0,,Kdo odpovídá za umístění a upevnění dětské autosedačky v souladu s návodem k jejímu použití?
+408,RP0604323,259,4,2,b,0,,"Na silniční vegetaci, pokud to není povoleno místní úpravou na pozemní komunikaci:"
+409,RP0604324,259,4,2,c,0,,Na jednosměrné pozemní komunikaci smí řidič zastavit a stát:
+410,RP0604332,259,4,2,a,0,,"Před železničním přejezdem, u kterého je umístěna dopravní značka ""Stůj, dej přednost v jízdě!"", musí řidič zastavit vozidlo:"
+411,RP0604199,259,4,2,a,0,,"Řidič, který měl účast na dopravní nehodě, je povinen:"
+412,RP0604205,259,4,2,a,0,,"Svítí-li světlo signálu se žlutým světlem ""Pozor!"" na křižovatce přerušovaně:"
+413,RP0604222,260,4,2,a,0,,Vozidlo vjíždějící na pozemní komunikaci:
+414,RP0604167,260,4,2,b,0,,"Řidič, který při předjíždění motorového vozidla vybočuje ze směru své jízdy:"
+415,RP0606088,260,4,2,a,0,,Během jízdy motorovým vozidlem není ze zákona zakázáno kouřit:
+416,RP0606455,260,4,2,b,1,,Při tomto pokynu policisty je řidič:
+417,RP1006013,261,4,2,c,1,,Tento pokyn policisty znamená:
+418,RP1006014,261,4,2,c,1,,"V dané situaci, mohou účastníci silničního provozu odbočovat?"
+419,RP0605335,261,4,2,b,0,,"Je jezdec na koni, který se pohybuje po pozemní komunikaci, řidičem?"
+420,RP0605336,262,4,2,a,0,,"Platí pro jezdce na koni, který jede po pozemní komunikaci, povinnosti a práva řidiče?"
+421,RP0605341,262,4,2,c,0,,"Vozka, který řídí potahové vozidlo, je:"
+422,RP0605346,262,4,2,b,0,,"Mohou účastníci provozu na pozemních komunikacích používat tzv. aktivní antiradary, tj. technické prostředky, které znemožňují nebo ovlivňují funkci technických prostředků používaných policií při dohledu na bezpečnost provozu?"
+423,RP1401031,262,4,2,b,0,,Provozovatel vozidla je:
+424,RP0605349,262,4,2,b,0,,"Je vozka, který řídí potahové vozidlo, řidičem?"
+425,RP0605356,262,4,2,a,0,,Stát znamená:
+426,RP0605357,263,4,2,a,0,,Dát přednost v jízdě znamená:
+427,RP0605359,263,4,2,a,0,,"Místo, v němž se pozemní komunikace protínají nebo spojují, nejde-li o vyústění účelové pozemní komunikace na jinou pozemní komunikaci, se nazývá:"
+428,RP0605361,263,4,2,a,0,,Řidič smí v provozu na pozemních komunikacích užít:
+429,RP0605363,263,4,2,a,0,,Je řidič povinen dbát zvýšené opatrnosti vůči výcvikovým vozidlům autoškoly?
+430,RP1401023,264,4,2,b,0,,"Řidič motorového vozidla je povinen podrobit vozidlo technické silniční kontrole největší přípustné hmotnosti na nápravu, největší přípustné hmotnosti vozidla nebo jízdní soupravy nebo technického stavu vozidla nebo jízdní soupravy na výzvu:"
+431,RP0605324,264,4,2,a,0,,"Provozovatel silničního motorového vozidla nesmí provozovat na pozemních komunikacích vozidlo, které:"
+432,RP0605328,264,4,2,a,0,,Při jízdě po silnici pro motorová vozidla:
+433,RP0605330,264,4,2,b,0,,Řidič odbočující z kruhového objezdu:
+434,RP0605332,264,4,2,b,0,,"Může řidič motorového vozidla předjíždět bezprostředně před přechodem pro chodce, pokud dává znamení o změně směru jízdy?"
+435,RP0605333,264,4,2,a,0,,Při jízdě na dálnici:
+436,RP0605442,265,4,2,a,0,,Na silnici pro motorová vozidla:
+437,RP0605257,265,4,2,a,1,,Řidič předjížděného vozidla:
+438,RP1006015,265,4,2,a,0,,Řidič nesmí předjíždět:
+439,RP0605297,265,4,2,c,0,,Řidiči protijedoucích vozidel se vyhýbají:
+440,RP0605248,266,4,2,a,0,,"Dojde-li při jízdě vozidla v tunelu k poruše vozidla, pro kterou se toto vozidlo stalo nepojízdným:"
+441,RP0605287,266,4,2,a,0,,"Dojde-li při jízdě vozidla v tunelu k poruše vozidla, pro kterou se toto vozidlo stalo nepojízdným:"
+442,RP0605288,266,4,2,c,0,,Řidič nesmí zastavit a stát:
+443,RP0605289,266,4,2,a,0,,"Řidič vozidla, které je povinně vybaveno přenosným trojúhelníkem a pro technickou závadu se na pozemní komunikaci mimo obec stalo nepojízdným, je povinen tento trojúhelník umístit:"
+444,RP0605261,266,4,2,c,0,,Ve zvláštním motorovém vozidle nesmějí být přepravovány:
+445,RP0605262,267,4,2,c,0,,Strážník obecní policie :
+446,RP0605263,267,4,2,b,0,,Celník ve stejnokroji:
+447,RP0605264,267,4,2,b,0,,"Přečnívá-li za snížené viditelnosti náklad vozidlo vpředu nebo vzadu o více než 1 metr, musí být přečnívající konec nákladu:"
+448,RP0605265,267,4,2,a,1,,"Přečnívá-li za nesnížené viditelnosti náklad vozidlo vpředu nebo vzadu o více než 1 metr, musí být přečnívající konec nákladu:"
+449,RP0605266,268,4,2,a,0,,"Přečnívá-li za nesnížené viditelnosti náklad z boku u motorového vozidla nebo jízdní soupravy vnější okraj obrysových světel o více než 40 cm, musí být přečnívající konec nákladu:"
+450,RP0605267,268,4,2,b,0,,"Přečnívá-li za snížené viditelnosti náklad z boku u motorového vozidla nebo jízdní soupravy vnější okraj obrysových světel o více než 40 cm, musí být přečnívající konec nákladu:"
+451,RP0605268,268,4,2,c,0,,"Zvláštním způsobem musí být označen náklad, který přečnívá vozidlo vpředu nebo vzadu:"
+452,RP0605269,268,4,2,a,0,,"Zvláštním způsobem musí být označen náklad, který z boku u motorového vozidla nebo jízdní soupravy přečnívá:"
+453,RP0605270,268,4,2,a,0,,K měření rychlosti vozidel je oprávněna:
+454,RP0605271,269,4,2,b,0,,"Náklad, který přečnívá vpředu nebo vzadu vozidlo, musí být zvláštním způsobem označen, pouze pokud takto přečnívá:"
+455,RP0605272,269,4,2,a,0,,Nakládání či skládání nákladu na pozemní komunikaci:
+456,RP0605273,269,4,2,a,0,,Nakládání či skládání nákladu na pozemní komunikaci:
+457,RP0605274,269,4,2,a,0,,Při nakládání nebo skládání nákladu na pozemní komunikaci:
+458,RP0605275,269,4,2,a,0,,Přepravované věci musí být ve vozidle umístěny:
+459,RP0605276,270,4,2,a,0,,Náklad musí být na vozidle umístěn a upevněn:
+460,RP0605278,270,4,2,a,0,,Při přepravě nákladu nesmějí po straně z vozidla vyčnívat:
+461,RP0605280,270,4,2,a,0,,Při přepravě živých zvířat:
+462,RP0605281,270,4,2,a,0,,Za nesnížené viditelnosti při přepravě zemědělských produktů nemusí být zvláštním způsobem označen náklad přečnívající:
+463,RP1401020,270,4,2,a,0,,"Stanovené osvětlení, odrazky a registrační značka, rozpoznávací značka státu ani vyznačení nejvyšší povolené rychlosti:"
+464,RP0605487,271,4,2,b,0,,"Vyžadují-li provozní nebo jiné závažné důvody, aby osoby při vystupování z vozidla hromadné dopravy osob mimo zastávku nebo nastupování do něj mimo zastávku vstoupily do vozovky:"
+465,RP0605494,271,4,2,c,0,,"Je-li překážkou provozu na pozemní komunikaci vozidlo, které provozovatel neodstranil, rozhodne o jeho odstranění:"
+466,RP0605497,271,4,2,c,0,,"Při vlečení motorového vozidla na tyči musí být délka tyče taková, aby vzdálenost mezi vozidly nebyla:"
+467,RP0605500,271,4,2,a,0,,"Při řízení provozu na křižovatce policistou je řidič vozidla, pro kterého z pokynu policisty taková povinnost vyplývá, povinen zastavit vozidlo:"
+468,RP0605511,271,4,2,b,0,,V pěší zóně smí řidič jet rychlostí:
+469,RP0605521,272,4,2,a,0,,V obytné zóně řidič:
+470,RP0605522,272,4,2,a,0,,V pěší zóně:
+471,RP0605523,272,4,2,a,0,,Hry dětí na pozemní komunikaci:
+472,RP0605524,272,4,2,a,0,,V obytné zóně:
+473,RP0605525,272,4,2,a,0,,V pěší zóně:
+474,RP0605528,272,4,2,b,0,,V obytné zóně smí řidič jet rychlostí:
+475,RP0605530,273,4,2,a,0,,Chodci v obytné zóně:
+476,RP0605531,273,4,2,a,0,,Chodci v pěší zóně:
+477,RP0605534,273,4,2,a,0,,Při jízdě v obytné zóně:
+478,RP0605535,273,4,2,a,0,,Při jízdě v pěší zóně:
+479,RP0605538,274,4,2,b,1,,Mimo obec se na pozemní komunikaci o dvou nebo více jízdních pruzích v jednom směru jízdy jezdí:
+480,RP0605558,274,4,2,a,0,,"Nemohou-li se řidiči protijedoucích vozidel bezpečně vyhnout v situaci, kdy k bezpečnému vyhnutí není nutné, aby musel jeden z řidičů couvat:"
+481,RP0605559,274,4,2,c,0,,"Nemohou-li se řidiči protijedoucích vozidel bezpečně vyhnout v situaci, kdy je k bezpečnému vyhnutí nutné, aby jeden z řidičů couval:"
+482,RP0605566,275,4,2,a,0,,Za křižovatku se nepovažuje:
+483,RP0606009,275,4,2,b,1,,Svislé dopravní značky upravující přednost:
+484,RP0606052,275,4,2,b,0,,"Řidič motorového vozidla, který je povinen užít přenosného výstražného trojúhelníku, jej musí umístit:"
+485,RP0606058,276,4,2,a,0,,Pěší zóna je:
+486,RP0606059,276,4,2,a,0,,"Dojde-li během jízdy na dálnici na vozidle nebo nákladu k závadě, pro kterou nelze dosáhnout na rovině rychlosti nejméně 80 km/h, musí řidič:"
+487,RP0606061,276,4,2,a,0,,"Během jízdy na dálnici mimo obec se ukázalo, že s Vaším vozidlem ve stoupání nelze dosáhnout rychlosti nejméně 80 km/h (např. pro nedostatečný výkon motoru nebo pro hmotnost přepravovaného nákladu). Můžete pokračovat v jízdě po dálnici?"
+488,RP0606062,276,4,2,a,0,,"Během jízdy na silnici pro motorová vozidla mimo obec se ukázalo, že Vaše vozidlo ve stoupání nedosahuje rychlosti nejméně 80 km/h (např. pro nedostatečný výkon motoru nebo pro hmotnost přepravovaného nákladu). Můžete pokračovat v jízdě po této silnici?"
+489,RP0606078,276,4,2,a,0,,"Po pozemní komunikaci jde osoba, která vede psa. Vztahují se na ni povinnosti průvodce vedených zvířat?"
+490,RP0606079,277,4,2,a,0,,Zastavit znamená:
+491,RP0606081,277,4,2,a,0,,Patří k povinnostem účastníka provozu na pozemních komunikacích řídit se pokyny strážníků obecní policie?
+492,RP0606082,277,4,2,a,0,,Během jízdy může kouřit:
+493,RP0606213,277,4,2,a,0,,Při čerpání pohonných hmot mají přednost:
+494,RP0606063,277,4,2,a,0,,V prostoru čerpací stanice pohonných hmot je zakázáno:
+495,RP0606064,277,4,2,a,0,,Provozovatel silničního motorového vozidla nesmí provozovat na pozemních komunikacích vozidlo:
+496,RP0606065,278,4,2,a,0,,V prostoru čerpací stanice pohonných hmot je zakázáno:
+497,RP0606068,278,4,2,a,0,,Vozidlo hromadné dopravy osob je:
+498,RP0606069,278,4,2,a,0,,"Patří vojenský policista mezi osoby, které jsou oprávněny k řízení provozu na pozemních komunikacích?"
+499,RP0606071,278,4,2,a,0,,Řidič na pozemní komunikaci s jednosměrným provozem:
+500,RP0606072,278,4,2,a,0,,Řidič motorového vozidla:
+501,RP0606073,279,4,2,c,0,,Přejíždět z jednoho jízdního pruhu do druhého smí řidič jen tehdy:
+502,RP0606095,279,4,2,a,0,,"Kdy smíte při jízdě s motorovým vozidlem, které je vybaveno světly pro denní svícení, těmito světly svítit?"
+503,RP0606097,279,4,2,c,0,,Podél tramvaje se jezdí:
+504,RP0606098,280,4,2,a,1,,Řidič při vjíždění na pozemní komunikaci z místa ležícího mimo pozemní komunikaci musí:
+505,RP0606099,280,4,2,a,0,,Tramvaj zastavila v zastávce bez nástupního ostrůvku. Řidič jiného vozidla jedoucího za touto tramvají musí:
+506,RP0606101,280,4,2,b,0,,"Řidič, který se po předjetí zařazuje před vozidlo, které předjel:"
+507,RP0606102,281,4,2,b,0,,"Řidič motorového vozidla o maximální přípustné hmotnosti převyšující 3 500 kg, s výjimkou autobusu, smí jet mimo obec rychlostí nejvýše:"
+508,RP0606103,281,4,2,a,0,,"Pokud není dopravní značkou ""Nejvyšší dovolená rychlost"" dovolena rychlost vyšší, smí jet řidič v obci rychlostí nejvýše:"
+509,RP0606104,281,4,2,c,0,,Při použití sněhových řetězů na vozidle smí jet řidič:
+510,RP0606106,281,4,2,c,0,,Řidiči protijedoucích vozidel se vyhýbají:
+511,RP0606107,281,4,2,b,0,,Ustanovení o provozu na dálnici platí:
+512,RP0606108,282,4,2,c,0,,Vjíždět na dálnici a vyjíždět z dálnice smí řidič:
+513,RP0606110,282,4,2,c,0,,"Na křižovatce, kde není dopravními značkami rozlišena přednost v jízdě, řidič musí dát přednost v jízdě:"
+514,RP0606112,282,4,2,b,0,,"Řidič nesmí vjet do křižovatky, nedovoluje-li mu situace pokračovat v jízdě v křižovatce a za křižovatkou, takže by byl nucen zastavit vozidlo v křižovatce. To neplatí:"
+515,RP0606113,282,4,2,b,0,,"Řidič nesmí vjet do křižovatky, nedovoluje-li mu situace pokračovat v jízdě v křižovatce a za křižovatkou, takže by byl nucen zastavit vozidlo v křižovatce. To neplatí:"
+516,RP0606212,283,4,2,a,0,,Zákon o silničním provozu upravuje pravidla provozu:
+517,RP0606214,283,4,2,b,0,,Dát přednost v jízdě znamená povinnost řidiče:
+518,RP0606125,283,4,2,a,0,,Řidič nesmí požít alkoholický nápoj nebo užít návykovou látku:
+519,RP0606127,283,4,2,b,0,,Na pozemní komunikaci se jezdí:
+520,RP0606229,283,4,2,c,0,,Na krajnici smí řidič motorového vozidla vjet:
+521,RP0606114,283,4,2,a,0,,Mimo obec se na pozemní komunikaci o dvou nebo více jízdních pruzích vyznačených na vozovce v jednom směru jízdy jezdí:
+522,RP0606115,284,4,2,c,0,,Zajíždí-li řidič za účelem zastavení nebo stání k okraji pozemní komunikace nebo k chodníku:
+523,RP0606116,284,4,2,b,0,,V obci na pozemní komunikaci o dvou nebo více jízdních pruzích vyznačených na vozovce v jednom směru jízdy smí řidič motorového vozidla užívat k jízdě:
+524,RP0606117,284,4,2,c,0,,Nastupovat do vozidla nebo vystupovat z něj se smí jen tehdy:
+525,RP0606118,284,4,2,c,0,,"Je-li dávána výstraha přerušovaným zvukem houkačky nebo zvonku přejezdového zabezpečovacího zařízení, znamená to, že řidič:"
+526,RP0606119,284,4,2,b,0,,Vozidla se před železničním přejezdem řadí:
+527,RP0606120,285,4,2,b,0,,Při přejíždění železničního přejezdu nesmí řidič:
+528,RP0606121,285,4,2,a,0,,"Je-li dávána výstraha dvěma červenými střídavě přerušovanými světly signálu přejezdového zabezpečovacího zařízení, znamená to, že řidič:"
+529,RP0606122,285,4,2,c,0,,"Svítí-li přerušované bílé světlo signálu přejezdového zabezpečovacího zařízení, smí 50 m před železničním přejezdem a při jeho přejíždění jet řidič rychlostí:"
+530,RP0606230,285,4,2,c,0,,Přejíždět z jednoho jízdního pruhu do druhého smí řidič jen tehdy:
+531,RP0606231,285,4,2,a,0,,Podél nástupního nebo ochranného ostrůvku se jezdí:
+532,RP0606129,285,4,2,a,0,,Na tramvajový pás v úrovni vozovky se smí v podélném směru vjet:
+533,RP0606130,286,4,2,c,0,,"Řidič, který při objíždění vozidla, jež zastavilo nebo stojí, nebo při objíždění překážky provozu na pozemních komunikacích anebo chodce, vybočuje ze směru své jízdy:"
+534,RP0606132,286,4,2,a,0,,Řidič nesmí předjíždět:
+535,RP0606133,286,4,2,c,0,,Řidič smí jet jen takovou rychlostí:
+536,RP0606134,286,4,2,a,0,,Řidiči protijedoucích vozidel se vyhýbají:
+537,RP0606135,286,4,2,a,0,,Při odbočování na křižovatce nebo na místo ležící mimo pozemní komunikaci:
+538,RP0606136,286,4,2,b,0,,Při odbočování řidič nesmí:
+539,RP0606137,287,4,2,b,0,,Před odbočováním vlevo se musí řidič zařadit:
+540,RP0606228,287,4,2,b,0,,Řidič musí dát přednost v jízdě vozidlům jedoucím po pozemní komunikaci:
+541,RP0606138,287,4,2,a,0,,Vozidla vjíždějící na pozemní komunikaci:
+542,RP0606139,287,4,2,b,0,,Při couvání řidič nesmí:
+543,RP0606143,287,4,2,c,0,,"Řidič, který se hodlá vzdálit od vozidla tak, že nemůže v případě potřeby okamžitě zasáhnout:"
+544,RP0606144,288,4,2,a,0,,"Dojde-li při jízdě vozidla v tunelu k poruše vozidla, pro kterou se toto vozidlo stalo nepojízdným:"
+545,RP0606145,288,4,2,a,0,,"Dojde-li při jízdě vozidla v tunelu k poruše vozidla, pro kterou se toto vozidlo stalo nepojízdným:"
+546,RP0606146,288,4,2,a,0,,"Při jízdě v tunelu došlo k poruše vozidla, pro kterou se toto vozidlo stalo nepojízdným. Řidič porouchaného vozidla je:"
+547,RP0606147,288,4,2,a,0,,"V tunelu došlo k poruše motorového vozidla, které se stalo nepojízdným. Jako řidič takového vozidla nesmíte:"
+548,RP0606148,289,4,2,c,0,,Obytná zóna je:
+549,RP0606151,289,4,2,a,0,,Přednost při čerpání pohonných hmot mají:
+550,RP0606152,289,4,2,b,0,,Při vlečení motorového vozidla se smí jet rychlostí:
+551,RP0606141,289,4,2,c,0,,"Ten, kdo způsobil překážku provozu na pozemních komunikacích:"
+552,RP0606142,289,4,2,c,0,,Při zastavení vozidla před železničním přejezdem:
+553,RP1401155,289,4,2,a,0,,"Svítí-li zvláštní výstražné světlo modré nebo modré a červené barvy na stojícím vozidle, musí řidiči ostatních vozidel podle okolností:"
+554,RP0606154,290,4,2,a,0,,Při čerpání pohonných hmot mají přednost:
+555,RP0606155,290,4,2,a,0,,Při čerpání pohonných hmot mají přednost:
+556,RP0606156,290,4,2,c,0,,Překážka provozu na pozemních komunikacích musí být označena:
+557,RP0606157,290,4,2,c,0,,"Dojde-li při dopravní nehodě k poškození pozemní komunikace, jsou účastníci dopravní nehody povinni:"
+558,RP0606158,290,4,2,c,0,,"Dojde-li při dopravní nehodě k poškození životního prostředí, jsou účastníci dopravní nehody povinni:"
+559,RP0606159,291,4,2,c,0,,"Při řízení provozu na křižovatce znamená pro řidiče signál se současně svítícím červeným a žlutým světlem ""Pozor!"":"
+560,RP0606160,291,4,2,c,0,,"""Signál žlutého světla ve tvaru chodce"", jímž je doplněn signál se zelenou šipkou směřující vpravo nebo vlevo, upozorňuje řidiče, že při jízdě směrem, kterým tato šipka ukazuje:"
+561,RP0606163,291,4,2,a,0,,"Nesvítí-li přerušované bílé světlo signálu přejezdového zabezpečovacího zařízení, smí řidič ve vzdálenosti 50 m před železničním přejezdem a při jeho přejíždění jet rychlostí:"
+562,RP0606165,291,4,2,a,0,,Řidič smí zastavit a stát:
+563,RP0606166,291,4,2,c,0,,Před železničním přejezdem:
+564,RP0606167,292,4,2,b,0,,Vozidlům s právem přednostní jízdy a vozidlům jimi doprovázeným musí řidiči ostatních vozidel:
+565,RP0606168,292,4,2,c,0,,Před čerpáním pohonných hmot musí řidič:
+566,RP0606169,292,4,2,b,0,,V provozu na pozemních komunikacích je zakázáno:
+567,RP0606170,292,4,2,c,0,,Do skupiny tvořené vozidly s právem přednostní jízdy a vozidly jimi doprovázenými se řidiči ostatních vozidel:
+568,RP0606171,292,4,2,c,0,,V prostoru čerpací stanice pohonných hmot:
+569,RP0606225,293,4,2,c,0,,Kdo způsobil překážku provozu na pozemních komunikacích:
+570,RP0606172,293,4,2,b,0,,Účastníci dopravní nehody jsou povinni:
+571,RP0606173,293,4,2,a,1,,Jaký je vztah mezi světelnými signály a svislými dopravními značkami upravujícími přednost?
+572,RP0606224,294,4,2,a,0,,Účastníci dopravní nehody jsou povinni:
+573,RP0606174,294,4,2,c,0,,Účastníci dopravní nehody jsou povinni:
+574,RP0606183,294,4,2,c,0,,Při přepravě nákladu:
+575,RP0606184,294,4,2,a,0,,Při přepravě živých zvířat:
+576,RP0606185,294,4,2,c,0,,Místní úprava provozu na pozemních komunikacích:
+577,RP0606186,294,4,2,c,0,,Světelné signály:
+578,RP0606187,295,4,2,b,0,,Svislé zákazové dopravní značky:
+579,RP0606282,295,4,2,a,0,,Vodorovné dopravní značky jsou vyznačeny:
+580,RP0606175,295,4,2,c,0,,"Při řízení provozu na křižovatce signál se současně svítícím červeným a žlutým světlem ""Pozor!"" znamená pro řidiče povinnost:"
+581,RP0606176,295,4,2,a,0,,Signál dvou vedle sebe umístěných střídavě přerušovaných červených světel znamená pro řidiče:
+582,RP0606177,295,4,2,b,0,,Znamení k zastavení vozidla dává policista ve stejnokroji:
+583,RP0606178,295,4,2,c,0,,Z jedoucího vozidla dává policista ve stejnokroji znamení k zastavení vozidla:
+584,RP0606179,296,4,2,a,0,,V obytné zóně řidič smí jet rychlostí:
+585,RP0606180,296,4,2,a,0,,"Při přepravě sypkých substrátů, například písku, musí být:"
+586,RP0606181,296,4,2,a,0,,Řidič smí na dálnici a na silnici pro motorová vozidla vjíždět a z nich vyjíždět:
+587,RP0606182,296,4,2,a,0,,Na dálnici a na silnici pro motorová vozidla je zastavení a stání dovoleno:
+588,RP0606279,296,4,2,c,0,,Na dálnici a na silnici pro motorová vozidla je vlečení motorového vozidla dovoleno jen tehdy:
+589,RP0606281,297,4,2,b,0,,V obytné a pěší zóně smí řidič jet rychlostí nejvýše:
+590,RP0606189,297,4,2,a,0,,V obytné a pěší zóně je stání dovoleno:
+591,RP0606190,297,4,2,a,0,,Na pozemní komunikaci o třech jízdních pruzích vyznačených na vozovce v jednom směru jízdy smí řidič přejíždět z levého jízdního pruhu do středního jízdního pruhu jen:
+592,RP0606280,297,4,2,b,0,,Provozovatel vozidla nesmí přikázat nebo svěřit samostatné řízení vozidla:
+593,RP0606191,297,4,2,b,0,,"Vyžadují-li provozní nebo jiné závažné důvody, aby osoby při nastupování do autobusu, trolejbusu či tramvaje mimo zastávku vstoupily do vozovky:"
+594,RP0606192,298,4,2,b,0,,Řidič při vjíždění z účelové pozemní komunikace na jinou pozemní komunikaci:
+595,RP0606193,298,4,2,c,0,,Motorové vozidlo musí mít za jízdy:
+596,RP1401159,298,4,2,a,0,,"Pokud hustota provozu na dálnici a rychlostní silnici o dvou jízdních pruzích v jednom směru jízdy vyvolá vznik kolony stojících vozidel, jsou řidiči souběžně jedoucích vozidel povinni:"
+597,RP0606194,298,4,2,b,0,,"Řidič je povinen podrobit se vyšetření ke zjištění, zda není ovlivněn alkoholem nebo jinou návykovou látkou:"
+598,RP0606195,298,4,2,c,0,,Řidič nesmí při jízdě vozidlem:
+599,RP1401158,298,4,2,a,0,,Řidič motorového vozidla je povinen na výzvu policisty:
+600,RP0606291,299,4,2,c,0,,Je-li pro zařazování do průběžného jízdního pruhu zřízen připojovací jízdní pruh:
+601,RP0606222,299,4,2,b,0,,Při zařazování z připojovacího pruhu do průběžného pruhu:
+602,RP0606283,299,4,2,a,0,,Řidič nesmí předjíždět na křižovatce a v těsné blízkosti před ní; tento zákaz neplatí:
+603,RP0606232,299,4,2,c,0,,"O odstranění vozidla, které neoprávněně stojí na vyhrazeném parkovišti:"
+604,RP0606196,299,4,2,b,0,,Při vjíždění na kruhový objezd a jízdě po kruhovém objezdu:
+605,RP0606197,299,4,2,c,0,,Vozidlo musí mít za jízdy při snížené viditelnosti:
+606,RP0606288,300,4,2,a,0,,"Řidič jízdní soupravy, jejíž celková délka přesahuje 7 m, nesmí předjíždět jiné vozidlo:"
+607,RP0606198,300,4,2,a,0,,Zastavovat vozidlo je oprávněn:
+608,RP0606199,300,4,2,b,0,,K měření rychlosti vozidel je oprávněna:
+609,RP0606287,300,4,2,a,0,,Řidič motorového vozidla je povinen:
+610,RP0606201,300,4,2,c,0,,Řidič nesmí požít alkoholický nápoj:
+611,RP1401165,300,4,2,a,0,,Svítí-li zvláštní výstražné světlo modré nebo modré a červené barvy na stojícím vozidle:
+612,RP0606205,301,4,2,b,0,,"Dojde-li při jízdě vozidla v tunelu k poruše vozidla, pro kterou se toto vozidlo stalo nepojízdným, nebo dojde-li k dopravní nehodě, je řidič povinen neprodleně:"
+613,RP0606202,301,4,2,a,0,,"Řidič, který měl účast na dopravní nehodě:"
+614,RP0606203,301,4,2,b,0,,Svislé stálé dopravní značky jsou nadřazeny:
+615,RP0606204,301,4,2,c,0,,Řidič nesmí kouřit:
+616,RP0606206,301,4,2,a,0,,Řidič nesmí snížit náhle rychlost jízdy nebo náhle zastavit:
+617,RP0606208,301,4,2,c,0,,Rychlost jízdy musí řidič přizpůsobit:
+618,RP0606217,302,4,2,c,0,,Řidič nesmí při jízdě vozidlem:
+619,RP0606303,302,4,2,b,1,,"Mám, jako řidič automobilu z výhledu, za povinnost dát vozidlu přijíždějícímu zprava přednost v jízdě?"
+620,RP0606305,303,4,2,b,1,,Řidič smí oddělený tramvajový pás přejíždět jen příčně. Může přitom omezit v jízdě tramvaj?
+621,RP0606307,303,4,2,c,1,,"Pokud přijíždíte na tuto křižovatku, musíte dát přednost v jízdě všem vozidlům přijíždějícím:"
+622,RP0606309,304,4,2,a,1,,"Světelný signál se současně svítícím červeným a žlutým světlem ""Pozor"", znamená pro řidiče povinnost:"
+623,RP0606310,304,4,2,a,1,,"Lze místo, kde se spojují vyobrazené pozemní komunikace, považovat za křižovatku?"
+624,RP0606313,305,4,2,b,1,,Mimo obec se na pozemní komunikaci o dvou nebo více jízdních pruzích vyznačených na vozovce v jednom směru jízdy jezdí:
+625,RP0606314,305,4,2,a,1,,Je cyklista řidičem se všemi právy a povinnostmi účastníka provozu na pozemních komunikacích?
+626,RP0606315,306,4,2,a,1,,Na pozemní komunikaci s jednosměrným provozem smí řidič couvat:
+627,RP0606316,306,4,2,b,1,,"Přípojné vozidlo, které jede v prostředním jízdním pruhu, má nejvyšší povolenou rychlost 75 km/h. Může toto vozidlo jet po dálnici?"
+628,RP0606317,307,4,2,a,1,,"Pokud přijíždíte na tuto křižovatku, musíte dát přednost:"
+629,RP0606347,307,4,2,a,0,,"Je jezdec na koni, který se pohybuje po pozemní komunikaci, řidičem a platí pro něj povinnosti a práva účastníků provozu na pozemních komunikacích?"
+630,RP0606348,307,4,2,a,0,,Během jízdy může kouřit:
+631,RP0606349,308,4,2,a,0,,"Řidič motorového vozidla, jehož celková hmotnost nepřevyšuje 3.500 kg, smí v obci zastavit a stát:"
+632,RP1401156,308,4,2,a,0,,"Pokud hustota provozu na silnici pro motorová vozidla o dvou jízdních pruzích v jednom směru jízdy vyvolá vznik kolony stojících vozidel, jsou řidiči souběžně jedoucích vozidel povinni:"
+633,RP0606272,308,4,2,c,0,,Na dálnici je vlečení motorového vozidla dovoleno jen tehdy:
+634,RP0606273,308,4,2,c,0,,Na silnici pro motorová vozidla je vlečení motorového vozidla dovoleno jen tehdy:
+635,RP0606356,308,4,2,a,0,,Silnice pro motorová vozidla je:
+636,RP0606358,309,4,2,b,1,,"Na signál se zeleným plným kruhovým světlem ""Volno"":"
+637,RP0606380,309,4,2,b,0,,"Je jezdec na koloběžce, který se pohybuje po pozemní komunikaci, řidičem?"
+638,RP0606382,309,4,2,b,0,,Dávat světelné výstražné znamení krátkým přerušovaným rozsvícením dálkových světel nebo přepínáním potkávacích a dálkových světel k upozornění řidiče předjížděného vozidla:
+639,RP0606383,309,4,2,c,0,,Dávat zvukové výstražné znamení k upozornění řidiče předjížděného vozidla:
+640,RP0606384,310,4,2,b,0,,"Vyžadují-li provozní nebo jiné závažné důvody, aby osoby při vystupování z vozidla taxislužby vstoupily do vozovky:"
+641,RP0606385,310,4,2,b,0,,"Vyžadují-li provozní nebo jiné závažné důvody, aby osoby při vystupování z autobusu mimo zastávku vstoupily do vozovky:"
+642,RP0606415,310,4,2,b,0,,Vozidlem se pro účely provozu na pozemních komunikacích rozumí:
+643,RP0606416,310,4,2,b,0,,Podél tramvaje se jezdí:
+644,RP0606417,310,4,2,a,0,,Řidiči je na dálnici a na silnici pro motorová vozidla zakázáno:
+645,RP0606418,310,4,2,c,0,,Řidič nesmí zastavit a stát:
+646,RP0606419,311,4,2,a,0,,U vlečeného vozidla musí být za snížené viditelnosti rozsvícena:
+647,RP0606424,311,4,2,c,0,,"Řidič vozidla, které je vybaveno zvláštním výstražným světlem oranžové barvy, smí tohoto světla užívat:"
+648,RP0808010,312,4,2,c,1,,Řidiči motorových vozidel mohou vjet do vyznačeného středního pruhu pozemní komunikace:
+649,RP0808019,312,4,2,b,0,,Krajnice je část povrchu pozemní komunikace:
+650,RP0901001,312,4,2,a,0,,"Účastníci dopravní nehody, při které došlo ke hmotné škodě na majetku třetí osoby, s výjimkou škody na vozidle, jehož řidič má účast na dopravní nehodě nebo škody na věci přepravované v tomto vozidle:"
+651,RP0901002,313,4,2,a,0,,"Dojde-li při dopravní nehodě k poškození obecně prospěšného zařízení, jsou účastníci dopravní nehody:"
+652,RP1006002,313,4,2,a,1,,Při řízení křižovatky policistou mohou pokračovat v jízdě vozidla:
+653,RP1006004,313,4,2,c,0,,Podél nástupního ostrůvku nebo ochranného ostrůvku se jezdí:
+654,RP1004001,314,4,2,a,0,,Přejíždět z jednoho jízdního pruhu do druhého smí řidič jen tehdy:
+655,RP1008006,314,4,2,c,0,,"""Řidič"" je:"
+656,RP1401012,314,4,2,b,0,,"""Chodec"":"
+657,RP1008008,314,4,2,b,0,,"""Zastavit"" znamená:"
+658,RP1008009,314,4,2,c,0,,"""Zastavit"" znamená:"
+659,RP1008011,315,4,2,a,0,,"""Zastavit"" znamená:"
+660,RP1008012,315,4,2,c,0,,"""Obec"":"
+661,RP1008013,315,4,2,b,0,,"""Zastavit vozidlo"" znamená:"
+662,RP1008014,315,4,2,a,0,,"""Zastavit vozidlo"" znamená:"
+663,RP1008015,315,4,2,c,0,,"""Dát přednost v jízdě"" znamená:"
+664,RP1008016,316,4,2,c,0,,"""Silnice pro motorová vozidla"":"
+665,RP1008017,316,4,2,a,0,,"""Silnice pro motorová vozidla"":"
+666,RP1008018,316,4,2,b,0,,"""Silnice pro motorová vozidla"":"
+667,RP1008019,316,4,2,c,0,,"""Připojovací pruh"":"
+668,RP1008020,316,4,2,a,0,,"""Připojovací pruh"":"
+669,RP1008021,316,4,2,b,0,,"""Připojovací pruh"":"
+670,RP1008022,317,4,2,b,0,,"""Křižovatka"":"
+671,RP1008023,317,4,2,a,0,,"""Křižovatka"":"
+672,RP1008024,317,4,2,b,0,,"""Křižovatka"":"
+673,RP1008025,317,4,2,b,0,,"""Tramvajový pás"":"
+674,RP1008026,318,4,2,a,0,,"""Tramvajový pás"":"
+675,RP1008027,318,4,2,b,0,,"""Obec"":"
+676,RP1008028,318,4,2,b,0,,"""Doklad totožnosti"":"
+677,RP1008029,318,4,2,c,0,,"""Doklad totožnosti"":"
+678,RP1401011,318,4,2,c,0,,"""Nemotorové vozidlo"" je:"
+679,RP1008002,319,4,2,a,0,,"""Přejezd pro cyklisty"":"
+680,RP1008003,319,4,2,a,0,,"""Řidič"" je:"
+681,RP1008004,319,4,2,c,0,,"""Řidič"" je:"
+682,RP1008005,319,4,2,b,0,,"""Vozidlo"":"
+683,RP1401008,319,4,2,b,0,,"""Nemotorové vozidlo"":"
+684,RP1401009,319,4,2,a,0,,"""Chodec"":"
+685,RP1008030,320,4,2,b,0,,"""Účastník provozu na pozemních komunikacích"":"
+686,RP1008031,320,4,2,a,0,,"""Vozka"":"
+687,RP1008032,320,4,2,c,0,,"""Motorové vozidlo"":"
+688,RP1008033,320,4,2,a,0,,"""Motorové vozidlo"":"
+689,RP1008034,320,4,2,a,0,,"""Jízdní souprava"":"
+690,RP1008035,320,4,2,c,0,,"""Jízdní souprava"":"
+691,RP1008037,320,4,2,c,0,,"""Stát"" znamená:"
+692,RP1008038,321,4,2,c,0,,"""Stát"" znamená:"
+693,RP1008039,321,4,2,a,0,,"""Stát"" znamená:"
+694,RP1008040,321,4,2,b,0,,"""Zastavit vozidlo"" znamená:"
+695,RP1008041,321,4,2,b,0,,"""Dálnice"":"
+696,RP1008042,321,4,2,a,0,,"""Dálnice"":"
+697,RP1401010,321,4,2,c,0,,"""Jízdní pruh"" je část vozovky:"
+698,RP1008043,322,4,2,b,0,,"""Krajnice"":"
+699,RP1008044,322,4,2,a,0,,"""Krajnice"":"
+700,RP1008045,322,4,2,b,0,,"""Krajnice"":"
+701,RP1008046,322,4,2,b,0,,"""Krajnice"":"
+702,RP1008047,323,4,2,a,0,,"""Průběžný pruh"":"
+703,RP1008048,323,4,2,c,0,,"""Průběžný pruh"":"
+704,RP1008049,323,4,2,a,0,,"""Železniční přejezd"":"
+705,RP1008050,323,4,2,c,0,,"""Železniční přejezd"":"
+706,RP1008051,324,4,2,b,0,,"""Přechod pro chodce"":"
+707,RP1008052,324,4,2,c,0,,"""Přechod pro chodce"":"
+708,RP1008053,324,4,2,a,0,,"""Přechod pro chodce"":"
+709,RP1008054,324,4,2,b,0,,"""Celostátní dopravní informační systém"":"
+710,RP1008055,325,4,2,c,0,,"""Celostátní dopravní informační systém"":"
+711,RP1008001,325,4,2,b,0,,"""Dát přednost v jízdě"" znamená:"
+712,RP1104001,325,4,2,a,0,,Křižovatka je místo:
+713,RP1104002,325,4,2,a,0,,"V obci smí řidič vozidla o celkové hmotnosti nepřevyšující 3.500 kg zastavit a stát kolmo, popřípadě šikmo k okraji pozemní komunikace jen:"
+714,RP1104003,325,4,2,c,0,,"Vyžadují-li to okolnosti, zejména není-li znamení o změně směru jízdy dávané směrovými světly nebo paží dostatečně viditelné, například pro šířku nákladu, musí se dávat znamení o změně směru jízdy:"
+715,RP1104004,326,4,2,c,0,,"Řidič motorového vozidla, jehož celková hmotnost převyšuje 3 500 kg, smí v obci zastavit a stát:"
+716,RP1104005,326,4,2,c,0,,"Dojde-li při jízdě vozidla v tunelu k poruše vozidla, pro kterou se toto vozidlo stalo nepojízdným, nebo dojde-li k dopravní nehodě, je řidič povinen:"
+717,RP1104006,326,4,2,a,0,,"Je porušením zákona, pokud vozidlo svítí za normální, nesnížené viditelnosti pouze světly pro denní svícení?"
+718,RP1107001,326,4,2,a,0,,Povinností přepravované osoby je:
+719,RP1107003,327,4,2,b,0,,"Na pozemní komunikaci o třech nebo více jízdních pruzích vyznačených na vozovce v jednom směru jízdy smí řidič nákladního automobilu o celkové hmotnosti převyšující 3 500 kg, jízdní soupravy, jejíž celková délka přesahuje 7 m, zvláštního motorového vozidla a motocyklu s nejvyšší povolenou rychlostí do 45 km/h užít k jízdě:"
+720,RP1108005,327,4,2,a,0,,"""Nesmět omezit"" znamená:"
+721,RP1108006,327,4,2,b,0,,"""Nesmět omezit"" znamená:"
+722,RP1108007,327,4,2,c,0,,"Nesmět omezit znamená povinnost počínat si tak, aby:"
+723,RP1108008,327,4,2,a,0,,Nesmět omezit znamená povinnost:
+724,RP1108009,328,4,2,a,0,,"Nesmět ohrozit znamená povinnost počínat si tak, aby:"
+725,RP1108010,328,4,2,a,0,,Nesmět ohrozit znamená povinnost:
+726,RP1108014,328,4,2,a,0,,"Chodce, který přechází pozemní komunikaci po přechodu pro chodce nebo který zjevně hodlá přecházet pozemní komunikaci po přechodu pro chodce:"
+727,RP1108015,328,4,2,a,0,,"Vztahuje se na řidiče tramvaje povinnost zastavit vozidlo před přechodem pro chodce, pokud by ohrozil nebo omezil chodce, který zjevně hodlá přecházet pozemní komunikaci po přechodu pro chodce?"
+728,RP1108016,328,4,2,a,0,,"Řidič, který při předjíždění vybočuje ze směru své jízdy:"
+729,RP1108018,329,4,2,b,0,,"Řidič, který při předjíždění motorového vozidla vybočuje ze směru své jízdy,:"
+730,RP1108019,329,4,2,b,0,,Řidič nesmí předjíždět:
+731,RP1108020,329,4,2,a,0,,Řidič nesmí předjíždět:
+732,RP1108012,329,4,2,a,0,,"""Nesmět ohrozit"" znamená:"
+733,RP1108013,329,4,2,c,0,,Řidič nesmí ohrozit chodce:
+734,RP2110001,329,4,2,a,0,,"Žadatel o řidičské oprávnění smí řídit motorové vozidlo skupiny, o kterou žádá:"
+735,RP2110009,330,4,2,a,1,,Řidič vozidla z výhledu při objíždění označené překážky v provozu:
+736,RP2110014,330,4,2,b,1,,Technickou silniční kontrolou se mimo jiné rozumí kontrola technického stavu vozidla. Řidič motorového vozidla je povinen:
+737,RP2110025,331,4,2,a,1,,Řidič vozidla z výhledu hodlá pokračovat v jízdě po hlavní pozemní komunikaci. Přitom:
+738,RP2110029,331,4,2,a,1,,"Smí řidič z výhledu zastavit vozidlo na přechodu pro chodce, aby měl náležitý výhled do křižovatky?"
+739,RP2110035,332,4,2,a,1,,Jakou minimální hloubku hlavních dezénových drážek nebo zářezů u zimních pneumatik musí mít řidič vozidla do 3500 kg celkové hmotnosti za touto dopravní značkou?
+740,RP2111001,332,4,2,a,0,,Řidič se smí otáčet:
+741,RP2202009,332,4,2,a,0,,"S kamarády jste se ve večerních hodinách zúčastnil oslavy a v době od 20:00 do 24:00 hodin jste vypil šest 12 stupňových piv (6 x 0,5 litru) a 5 velkých panáků (5 x 40 ml) tvrdého alkoholu. Můžete ráno v 5:00 hodin po vydatné snídani a studené sprše bez obav řídit vozidlo?"
+742,RP2202012,333,4,2,c,1,,"Signál žlutého světla ve tvaru chodce pro řidiče vozidla z výhledu znamená, že:"
+743,RP2202015,333,4,2,c,1,,"Řidič jedoucí po komunikaci označené touto dopravní značkou mimo obec, může jet rychlostí nejvýše:"
+744,RP2202016,334,4,2,a,1,,"Řidič jedoucí po dálnici, v úseku který prochází obcí, může jet rychlostí nejvýše:"
+745,RP2202017,334,4,2,c,1,,Jakou nejvyšší rychlostí můžete pokračovat po projetí křižovatky v přímém směru:
+746,RP2202019,335,4,2,a,1,,Smí se řidič vozidla z výhledu otočit do protisměru přes tramvajový pás?
+747,RP2202025,335,4,2,b,0,,"Jako řidič motorového vozidla musíte v zimě před vyjetím očistit vozidlo od nečistot, sněhu a námrazy, které:"
+748,RP2202027,336,4,2,a,1,,Jak se zachovám jako řidič osobního vozidla z výhledu pokud jedu při pravém okraji vozovky:
+749,RP2202028,336,4,2,b,1,,Osoba na přechodu pro chodce označená holí s bílými a červenými pruhy:
+750,RP2202036,337,4,2,a,1,,"Může ""osoba starší 10 let jedoucí na koloběžce"" přejíždět přes přechod pro chodce:"
+751,RP2202037,337,4,2,a,1,,Jak se zachová řidič vozidla z výhledu odbočujícího na pozemní komunikaci vpravo?
+752,RP2205008,338,4,2,b,0,,Zastavuje-li řidič u okraje pozemní komunikace:
+753,RP2205010,338,4,2,b,1,,Při zařazování z připojovacího pruhu do průběžného pruhu:
+754,RP2205015,338,4,2,b,0,,Jaké platí v České republice legislativní podmínky pro používání dětských zádržných systémů?
+755,RP2205017,339,4,2,a,1,,"Jak se zachová řidič vozidla přijíždějící k přechodu pro chodce, kde osoby zjevně hodlají přecházet pozemní komunikaci?"
+756,RP2205018,339,4,2,a,1,,Chodci ve vyobrazené dopravní situaci:
+757,RP2205020,340,4,2,b,1,,Řidič vozidla z výhledu hodlá pokračovat v jízdě vlevo. Přitom:
+758,RP2205023,340,4,2,c,1,,Řidič vozidla z výhledu ve vyobrazené dopravní situaci v obci:
+759,RP2205024,341,4,2,a,1,,Osoba na kolečkových lyžích je považována z hlediska pravidel provozu na pozemních komunikacích za:
+760,RP2205030,341,4,2,b,1,,Smí řidič vozidla z výhledu vjet na železniční přejezd?
+761,RP2210034,342,4,2,b,1,,Záchranářská ulička se tvoří:
+762,RP2303008,342,4,2,a,1,,Řidič autobusu za jízdy:
+763,RP2303009,343,4,2,a,1,,Může řidič řídit vozidlo pokud je jeho schopnost k řízení snížena v důsledku jeho zdravotního stavu?
+764,RP2303011,343,4,2,a,1,,Smí řidič při zastavení vozidla před železničním přejezdem za snížené viditelnosti užít potkávací světla?
+765,RP2303013,344,4,2,b,1,,Smí řidič traktoru přepravovat v kabině děti?
+766,RP2303014,344,4,2,c,0,,"Smí se s nákladním automobilem s okamžitou hmotností 12 000 kg vléci na tyči nákladní automobil,který má poruchu na brzdovém systému a má okamžitou hmotnost 15 000 kg?"
+767,RP2303024,345,4,2,b,1,,Za jakých podmínek smí řidič nákladního automobilu o nejvyšší povolené hmotnosti 7490 kg pokračovat v neděli v 16:00 hodin v jízdě po silnici č.16 směrem Mělník?
+768,RP2303025,346,4,2,b,1,,"Řidič nákladního automobilu při běžném provozu (pokud tomu nebrání lékařským potvrzením doložené objektivní zdravotní důvody), musí být na sedadle vybaveném bezpečnostním pásem:"
+769,RP2303026,347,4,2,a,1,,"Pokud tomu nebrání interní předpis provozovatele vozidla, v kabině nákladního automobilu na sedadle spolujezdce vybaveném bezpečnostními pásy se:"
+770,RP2303027,347,4,2,a,0,,"Pokud sedadlo spolujezdce v kabině nákladního automobilu není vybaveno zádržným bezpečnostním systémem, je zakázáno:"
+771,RP2303028,348,4,2,b,1,,Řidič autobusu (vozidla hromadné dopravy osob) nesmí:
+772,RP2303029,349,4,2,c,1,,Je možné přepravovat na předním sedadle osobního automobilu dítě mladší 12 let a nepřevyšující parametry dané zákonem pro jízdu v zádržném systému (150 cm / 36 kg)?
+773,RP2303017,350,4,2,b,1,,Smí řidič nákladního vozidla při jízdě vozidlem držet v ruce nebo jiným způsobem vysílačku?
+774,RP2306014,350,4,2,a,1,,"Osoba, která vede motocykl o objemu válců do 50 cm3, je:"
+775,RP2306015,351,4,2,a,0,,Řidič na motocyklu nesmí přepravovat na druhém sedadle osobu mladší:
+776,RP2306016,351,4,2,b,0,,Přepravovaná osoba při jízdě na motocyklu se musí:
+777,RP2306017,351,4,2,a,0,,"Pokud není motocykl vybaven směrovými světly, dává znamení o změně směru jízdy řidič:"
+778,RP2306018,351,4,2,b,0,,Znamení o změně směru jízdy paží se dává:
+779,RP2306023,352,4,2,c,1,,"Do jakého věku musí být dítě při jízdě na jízdním kole na silnici, místní komunikaci a veřejně přístupné účelové komunikaci (s výjimkou chodníku, cyklostezky, obytné a pěší zony) pod dohledem osoby starší 15 let?"
+780,RP2306024,352,4,2,a,0,,"Osoba vedoucí jízdní kolo nebo moped po komunikaci, kde není chodník, musí užít:"
+781,RP2306025,352,4,2,a,0,,V místě s nejvyšší dovolenou rychlostí nepřevyšující 30 km.h-1 je předepsaný bezpečný boční odstup při předjíždění cyklisty řidičem motorového vozidla:
+782,RP2306026,352,4,2,b,0,,"Jaký úmysl signalizuje nevidomý chodec, který mávne bílou slepeckou holí směrem k vozovce?"
+783,RP2306027,353,4,2,a,0,,"Jak musí být osvětleno jízdní kolo cyklisty za jízdy při snížené viditelnosti v místě, kde vozovka není dostatečně a souvisle osvětlena:"
+784,RP2306028,353,4,2,c,0,,"Smí chodec vstupovat na přechod pro chodce nebo na vozovku, přijíždějí-li ""vozidla s právem přednostní jízdy""?"
+785,RP2306031,353,4,2,a,1,,"Pokud bude řidič motorového vozidla z výhledu ve vyobrazené dopravní situaci v obci míjet cyklistu ve vyhrazeném jízdním pruhu, pak:"
+786,RP2306032,354,4,2,a,1,,Spolujezdec na motocyklu:
+787,RP2306033,354,4,2,a,1,,Řidič vozidla z výhledu ve vyobrazené dopravní situaci:
+788,RP2306034,355,4,2,a,0,,Smí osoba pohybující se pomocí ručního nebo motorového vozíku pro invalidy užít k jízdě chodník?
+789,RP2306036,355,4,2,a,1,,Smí řidič motorového vozidla z výhledu ve vyobrazené dopravní situaci předjet cyklistu?
+790,RP2306037,356,4,2,b,1,,"V jednotlivých případech a je-li to naléhavě nutné, mohou vozidla označená parkovacím průkazem pro osoby se zdravotním postižením vjíždět i do oblasti označené dopravní značkou:"
+791,RP2306038,357,4,2,c,1,,"Řidiči motorového vozidla označeného parkovacím průkazem pro osoby se zdravotním postižením nemusí v jednotlivých případech a je-li to naléhavě nutné, po dobu nezbytně potřebnou:"
+792,RP2402001,357,4,2,b,0,,Řidič vozidla jedoucí za jiným vozidlem:
+793,RP2403003,358,4,2,c,1,,"Je řidič motorového vozidla povinen dodržet bezpečný boční odstup (1,5 m resp.1m) při míjení cyklisty, který se pohybuje stejným směrem ve vyhrazeném jízdním pruhu?"
+794,RP2403005,359,4,2,a,1,,"Můžete od řidiče motocyklu s označením “L” (žák autoškoly), který je v dalším vozidle doprovázen učitelem, očekávat, že se při řízení dopustí nějaké chyby, například nedání přednosti v jízdě?"
+795,RP2403018,359,4,2,b,1,,Kde může řídit sedmnáctiletý řidič (L17) za doprovodu mentora?
+796,RP2403019,360,4,2,a,1,,"Jaký trest hrozí sedmnáctiletému řidiči (L17), který bude řídit motorové vozidlo skupiny B bez přítomnosti mentora v tomto vozidle?"
+797,RP2403020,360,4,2,a,1,,"Může sedmnáctiletý řidič (L17) řídit s kýmkoliv, kdo splňuje podmínky pro mentory stanovené zákonem?"
+798,RP2403021,361,4,2,b,1,,"Může sedmnáctiletý řidič (L17) řídit v přítomnosti mentora, který je pod vlivem alkoholu?"
+799,RP2403029,361,4,2,c,1,,Za jakých podmínek může sedmnáctiletý řidič (L17) po složení závěrečné zkoušky žadatele o řidičské oprávnění skupiny B řídit motorové vozidlo?
+800,RP2403030,362,4,2,a,1,,Jaké podmínky musí splňovat mentor sedmnáctiletého řidiče (L17)?
+801,RP2403031,363,4,2,b,1,,"Jaký je maximální počet mentorů, kteří mohou být zapsáni v Evidenční kartě sedmnáctiletého řidiče (L17)?"
+802,RP2403032,363,4,2,b,1,,Kde musí sedět mentor při doprovodu sedmnáctiletého řidiče (L17)?
+803,RP2403034,364,4,2,b,1,,"Je mentor při doprovodu sedmnáctiletého řidiče (L17) povinen prokázat svoji totožnost policistovi, vojenskému policistovi nebo celníkovi?"
+804,RP2403035,364,4,2,b,1,,"Je mentor při doprovodu sedmnáctiletého řidiče (L17) povinen podrobit se na výzvu policisty vyšetření, zda není pod vlivem alkoholu či jiné návykové látky?"
+805,RP2407014,365,4,2,c,0,,Řidič se nesmí otáčet:
+806,RP2407017,365,4,2,a,1,,Jak se zachová řidič červeného vozidla ve vyobrazené dopravní situaci?
+807,RP2407018,365,4,2,b,0,,Pokud osoba pohybující se pomocí ručního nebo motorového vozíku pro invalidy nemůže užít chodník:
+808,RP2407019,366,4,2,c,1,,Jakým způsobem lze ukončit platnost zákazových dopravních značek?
+809,RP2407020,366,4,2,a,1,,Může řidič motocyklu ve vyobrazené křižovatce pokračovat v přímém směru?
+810,RP2407022,367,4,2,b,1,,"Jakou maximální rychlostí může jet v obci řidič po pozemní komunikaci označené touto dopravní značkou, není-li stanoveno jinak?"
+811,RP2407023,367,4,2,a,0,,"Smí chodec vstupovat na přechod pro chodce nebo na vozovku, přijíždí-li tramvaj ?"
+812,RP2407026,368,4,2,a,1,,Může řidič motorového vozidla vjíždět do prostoru vyhrazeného jízdního pruhu?
+813,RP2407027,368,4,2,b,1,,Řidič vozidla z výhledu hodlá pokračovat v jízdě v přímém směru. Přitom:
+814,RP2407028,369,4,2,a,1,,Řidič vozidla z výhledu hodlá pokračovat v jízdě vlevo. Přitom:
+815,RP2407029,369,4,2,b,1,,"Jak se zachovám jako řidič motocyklu z výhledu, pokud jedu při pravém okraji vozovky:"
+816,RP2407034,370,4,2,b,1,,Řidič vozidla z výhledu ve vyobrazené křižovatce s přerušovaně svítícím žlutým světlem hodlá pokračovat v jízdě vlevo. Přitom:
+817,RP2407038,370,4,2,a,1,,"Jakým směrem může jet řidič nákladního vozidla o celkové hmotnosti nad 3500 kg,pokud není zaregistrován v systému elektronického mýtného?"
+818,RP2407039,371,4,2,b,1,,Může řidič jedoucí v přímém směru pokračovat za křižovatkou rychlostí 35 km/h?
+819,RP1108024,371,4,2,b,0,,Povinnost nesmět ohrozit a nesmět omezit se vztahuje
+820,RP1108025,371,4,2,c,0,,Kolonou vozidel se rozumí:
+821,RP2509001,372,4,2,a,0,,"Dojde-li při dopravní nehodě ke hmotné škodě na některém ze zúčastněných vozidel včetně přepravovaných věcí nižší než 200 000 Kč, jsou účastníci dopravní nehody povinni ohlásit tuto nehodu policistovi:"
+822,RP2509002,372,4,2,a,0,,"Dojde-li při dopravní nehodě ke hmotné škodě na některém ze zúčastněných vozidel včetně přepravovaných věcí nižší než 200 000 Kč, jsou účastníci dopravní nehody povinni ohlásit tuto nehodu policistovi:"
+823,RP2509003,372,4,2,a,0,,Účastníci dopravní nehody jsou povinni neprodleně ohlásit policistovi:
+824,RP2509004,372,4,2,a,0,,"Účastníci dopravní nehody jsou povinni neprodleně ohlásit tuto událost policistovi, dojde-li při nehodě:"
+825,RP2509005,373,4,2,a,0,,"Dojde-li při dopravní nehodě ke hmotné škodě pouze na vozidle, jehož řidič měl účast na dopravní nehodě nebo ke hmotné škodě na věci přepravované v tomto vozidle nepřevyšující 200 000 Kč:"
+826,RP0812007,374,5,1,a,0,,Stanice technické kontroly může při pravidelné technické prohlídce:
+827,RP0812008,374,5,1,a,0,,"Silniční vozidlo je technicky způsobilé k provozu na pozemních komunikacích, pokud:"
+828,RP0605452,374,5,1,a,0,,"Pokud je na silničním vozidle shledána vážná závada, je vozidlo:"
+829,RP0812004,374,5,1,a,0,,Pokud je technickou prohlídkou silničního vozidla shledána nebezpečná závada:
+830,RP0812005,374,5,1,a,0,,Přestavbou silničního vozidla je:
+831,RP0812006,375,5,1,a,0,,Za přestavbu silničního vozidla se považuje:
+832,RP0606476,375,5,1,a,0,,"Výrobce motorů, systémů a zařízení k pohonu vozidel:"
+833,RP1401099,375,5,1,a,0,,Provozovatel motocyklu přistaví tento motocykl k technické prohlídce nejpozději:
+834,RP0606005,375,5,1,a,0,,Historické vozidlo:
+835,RP0606075,376,5,1,c,0,,"Zjistíme-li závady na brzdovém systému, které zjevně znemožňují účinně zastavit vozidlo a tím ohrožují bezpečnost provozu na pozemních komunikacích:"
+836,RP0606076,376,5,1,a,0,,Lhůta pro přistavení silničního vozidla k pravidelné technické prohlídce se počítá ode dne:
+837,RP0606077,376,5,1,a,0,,"Vozidlo je technicky nezpůsobilé k provozu na pozemních komunikacích, pokud:"
+838,RP0606090,376,5,1,b,0,,"Nebrzděný přívěs, jehož přípustná hmotnost nepřevyšuje 750 kg a který nebyl dříve registrován v zahraničí, přistaví jeho provozovatel k technické prohlídce nejpozději ve lhůtě:"
+839,RP0606084,377,5,1,a,0,,K pohonu motorů vozidel se smí používat:
+840,RP0606244,377,5,1,a,0,,Historickým vozidlem je:
+841,RP0606245,377,5,1,a,0,,Historickým vozidlem je:
+842,RP0606297,377,5,1,a,0,,"Provozovatel osobního automobilu, který nebyl dříve registrován v zahraničí, přistaví tento automobil k technické prohlídce nejpozději ve lhůtě:"
+843,RP0606393,377,5,1,c,0,,Na téže nápravě musí být používány:
+844,RP0606394,378,5,1,a,0,,Používání pneumatik s protiskluzovými hroty:
+845,RP0606395,378,5,1,c,0,,Činná plocha pláště pneumatiky v provozu musí mít po celém obvodu a v celé šíři vrchního běhounu jasně viditelný dezén s hloubkou hlavních dezénových drážek:
+846,RP0606397,378,5,1,a,0,,Nová přípojná vozidla za osobní automobil:
+847,RP0606398,378,5,1,c,0,,Nově registrovaná přípojná vozidla:
+848,RP0606364,378,5,1,a,0,,Jiná než předepsaná nebo povolená světelná zařízení:
+849,RP0606367,378,5,1,a,0,,Okamžitá hmotnost jízdní soupravy:
+850,RP0606368,379,5,1,c,0,,Pokud přípojné vozidlo svými rozměry po připojení k tažnému vozidlu znemožní řidiči řádný výhled vnějšími zpětnými zrcátky:
+851,RP0606369,379,5,1,b,0,,Započítává se do největší povolené délky autobusů jakákoliv odnímatelná výbava (např. schrána na lyže atd.)?
+852,RP0606370,379,5,1,a,0,,Povinná výbava motorových a přípojných vozidel musí být umístěna ve vozidle:
+853,RP0606371,379,5,1,a,0,,Na vozidle mohou být použita jen taková světelná zařízení:
+854,RP0606372,379,5,1,a,0,,Úprava barvy světla vyzařovaného světelným zařízením vozidla je:
+855,RP0606373,379,5,1,a,0,,"Nádoby na záložní palivo musí být provedeny tak, aby:"
+856,RP0606375,380,5,1,a,0,,Dodatečná montáž předních mlhových světel na vozidlo je možná:
+857,RP0606378,380,5,1,a,0,,K pravidelné technické prohlídce může přistavit vozidlo:
+858,RP0606379,380,5,1,a,0,,Kontrolní nálepka osvědčující technickou způsobilost vozidla se umísťuje:
+859,RP1401141,380,5,1,b,0,,"Proděravěním kontrolní nálepky, osvědčující technickou způsobilost vozidla, se vyznačuje:"
+860,RP0606411,380,5,1,b,0,,Pokud je vozidlo vybaveno indikací defektu a soupravou pro bezdemontážní opravu pneumatiky:
+861,RP0606406,380,5,1,a,0,,Tabulku registrační značky umístí vlastník nebo provozovatel vozidla:
+862,RP0606407,381,5,1,a,0,,Tabulku registrační značky umístí vlastník nebo provozovatel vozidla:
+863,RP0606408,381,5,1,a,0,,Na tabulku registrační značky:
+864,RP0606409,381,5,1,a,0,,V těsné blízkosti tabulky registrační značky:
+865,RP0606472,381,5,1,a,0,,"Jestliže je vozidlo vybaveno tažným zařízením schváleným s odnímatelnou spojovací koulí bez použití nářadí, musí mít tuto kouli odejmutou, pokud:"
+866,RP0606473,381,5,1,a,0,,"Pneumatika náhradního kola, s výjimkou kola pro nouzové dojetí:"
+867,RP0606474,382,5,1,c,0,,"Pro spojování vozidel do jízdních souprav s nebrzděným přívěsem, jehož největší přípustná hmotnost nepřevyšuje 750 kg, platí že:"
+868,RP1006010,382,5,1,a,0,,Technickou prohlídkou silničního vozidla se rozumí:
+869,RP2210013,382,5,1,a,1,,Má vozidlo dle kontrolní nálepky na fotografii k dnešnímu dni platnou technickou prohlídku?
+870,RP2403002,383,5,1,b,1,,"Jaká je maximální povolená konstrukční rychlost elektrokoloběžky, kterou je možno řídit bez řidičského oprávnění?"
+871,RP0604217,384,6,2,a,0,,Provozovatel motorového vozidla odpovídá:
+872,RP0604218,384,6,2,a,0,,Pojištění odpovědnosti z provozu vozidla se vztahuje na:
+873,RP0605031,384,6,2,a,0,,Podmínky pro udělení příslušného řidičského oprávnění musí osoba splňovat:
+874,RP0605125,384,6,2,c,0,,Které z následujících motorových vozidel nesmíte řídit s řidičským oprávněním skupiny C:
+875,RP0605127,385,6,2,a,0,,Které z následujících motorových vozidel smíte řídit na základě řidičského oprávněním skupiny C:
+876,RP0605111,385,6,2,a,0,,Které z následujících motorových vozidel smíte řídit s řidičským oprávněním skupiny D:
+877,RP0605118,385,6,2,a,0,,Které z následujících motorových vozidel smíte řídit s řidičským oprávněním skupiny D:
+878,RP0605119,385,6,2,a,0,,"S řidičským oprávněním skupiny D smíte řídit jízdní soupravu za předpokladu, že k motorovému vozidlu, k jehož řízení řidičské oprávnění skupiny D opravňuje, připojíte:"
+879,RP0605137,386,6,2,a,0,,"Řídit motorové vozidlo určené pro přepravu osob, s dvaceti místy k sezení, jehož maximální přípustná hmotnost je 8.000 kg, pouze na základě řidičského oprávnění skupiny C:"
+880,RP0605291,386,6,2,a,0,,Pojištění odpovědnosti z provozu vozidla se vztahuje:
+881,RP0605367,386,6,2,c,0,,Policista smí řidiči na místě zadržet řidičský průkaz:
+882,RP0605368,386,6,2,a,0,,"Od řidiče motorového vozidla podezřelého ze spáchání přestupku proti bezpečnosti a plynulosti provozu na pozemních komunikacích, u kterého je důvodné podezření, že se bude vyhýbat přestupkovému řízení, je oprávněn vybrat kauci:"
+883,RP0605372,386,6,2,a,0,,Zdravotně způsobilý k řízení motorových vozidel není ten:
+884,RP0605373,387,6,2,a,0,,"Ten, kdo se v rozporu se zákonem nepodrobil pravidelné lékařské prohlídce a není proto držitelem platného posudku o zdravotní způsobilosti:"
+885,RP0605533,387,6,2,a,0,,Řidičský průkaz:
+886,RP0606014,387,6,2,a,0,,Mezinárodní řidičský průkaz:
+887,RP0606015,387,6,2,a,0,,Mezinárodní řidičský průkaz vydaný Českou republikou:
+888,RP0606017,387,6,2,a,0,,Držitel řidičského oprávnění nesmí mít:
+889,RP0606018,388,6,2,a,0,,Držitel řidičského průkazu:
+890,RP0606019,388,6,2,a,0,,Držitel mezinárodního řidičského průkazu:
+891,RP0606020,388,6,2,a,0,,"Změnu údajů, které jsou zaznamenávány v řidičském průkazu, je držitel řidičského průkazu povinen oznámit:"
+892,RP0606021,388,6,2,a,0,,"Změnu údajů, které jsou zaznamenávány v řidičském průkazu, je držitel řidičského průkazu povinen oznámit:"
+893,RP0606022,389,6,2,a,0,,"Změna údajů, které jsou zaznamenávány v řidičském průkazu, se příslušnému obecnímu úřadu obce s rozšířenou působností oznamuje nejpozději:"
+894,RP0606023,389,6,2,a,0,,Změnu příjmení musí držitel řidičského průkazu oznámit příslušnému obecnímu úřadu obce s rozšířenou působností nejpozději:
+895,RP0606024,389,6,2,a,0,,"Změnu příjmení musí držitel řidičského průkazu nejpozději do pěti pracovních dnů ode dne, kdy ke změně došlo, oznámit:"
+896,RP0606025,389,6,2,a,0,,"Ztrátu, odcizení, poškození nebo zničení řidičského průkazu je držitel řidičského oprávnění povinen:"
+897,RP0606026,389,6,2,a,0,,Ztrátu řidičského průkazu je držitel řidičského oprávnění povinen:
+898,RP0606027,389,6,2,a,0,,Odcizení řidičského průkazu je držitel řidičského oprávnění povinen:
+899,RP0606028,390,6,2,a,0,,Poškození řidičského průkazu je držitel řidičského oprávnění povinen:
+900,RP0606029,390,6,2,a,0,,Zničení řidičského průkazu je držitel řidičského oprávnění povinen:
+901,RP0606036,390,6,2,a,0,,"Řidičský průkaz je neplatný, jestliže:"
+902,RP0606038,390,6,2,a,0,,"Řidičský průkaz je neplatný, jestliže:"
+903,RP0606039,390,6,2,a,0,,"Řidičský průkaz je neplatný, jestliže:"
+904,RP0606040,390,6,2,a,0,,"Evidence údajů o řidičích je vedena v registru řidičů, jehož správcem je:"
+905,RP0606041,390,6,2,a,0,,Údaje z registru řidičů lze poskytnout:
+906,RP0606042,391,6,2,a,0,,Po dobu zadržení řidičského průkazu:
+907,RP0606302,391,6,2,a,0,,Které z následujících motorových vozidel smíte řídit na základě řidičského oprávnění skupiny C?
+908,RP0606320,391,6,2,a,0,,Které z následujících motorových vozidel smíte řídit s řidičským oprávněním skupiny B?
+909,RP0606336,391,6,2,a,0,,Řidič trolejbusu:
+910,RP0606338,391,6,2,b,0,,Držitelé řidičského oprávnění skupiny B mohou řídit:
+911,RP0606341,392,6,2,a,0,,Které z následujících motorových vozidel smíte řídit na základě řidičského oprávněním skupiny C:
+912,RP0606345,392,6,2,a,0,,"Řidičské oprávnění skupiny D + E není třeba k řízení jízdní soupravy složené z motorového vozidla, k jehož řízení opravňuje řidičské oprávnění skupiny D, a přípojného vozidla:"
+913,RP0606346,392,6,2,a,0,,"Řidičské oprávnění skupiny C + E není třeba k řízení jízdní soupravy složené z motorového vozidla, k jehož řízení opravňuje řidičské oprávnění skupiny C, a přípojného vozidla:"
+914,RP1401136,392,6,2,a,0,,"Dálnice, silnice a místní komunikace jsou sjízdné, jestliže umožňují bezpečný pohyb silničních a jiných vozidel přizpůsobený:"
+915,RP0606429,393,6,2,a,0,,"Silnice jsou sjízdné, jestliže umožňují bezpečný pohyb silničních a jiných vozidel přizpůsobený:"
+916,RP0606431,393,6,2,a,0,,"Místní komunikace jsou sjízdné, jestliže umožňují bezpečný pohyb silničních a jiných vozidel:"
+917,RP0606433,393,6,2,a,0,,"Závadou ve sjízdnosti dálnice se rozumí taková změna v její sjízdnosti, kterou:"
+918,RP1401135,393,6,2,a,0,,"Závadou ve sjízdnosti silnice se rozumí taková změna v její sjízdnosti, kterou:"
+919,RP0606435,394,6,2,a,0,,Které z následujících motorových vozidel smíte řídit na základě řidičského oprávnění skupiny D:
+920,RP0606440,394,6,2,c,0,,Které z následujících motorových vozidel nesmíte řídit s řidičským oprávněním skupiny B:
+921,RP0606402,394,6,2,a,0,,Které z následujících motorových vozidel smíte řídit s řidičským oprávněním skupiny B:
+922,RP0606403,394,6,2,a,0,,Které z následujících motorových vozidel smíte řídit na základě řidičského oprávnění skupiny C:
+923,RP1004002,395,6,2,b,0,,Zelená karta:
+924,RP1104011,395,6,2,b,0,,"Řidičské oprávnění skupiny C lze udělit jen žadateli, který je držitelem řidičského oprávnění skupiny:"
+925,RP1104012,395,6,2,a,0,,"Řidičské oprávnění skupiny D lze udělit jen žadateli, který je držitelem řidičského oprávnění skupiny:"
+926,RP1105001,395,6,2,b,0,,Zelená karta:
+927,RP1108002,395,6,2,a,0,,"Policista může zabránit v jízdě motorovému vozidlu použitím technického prostředku (tzv. botičky) nebo odtažením vozidla, jestliže:"
+928,RP1108026,396,6,2,b,0,,"Řidič, který dosáhl 12 bodů a pozbyl řidičské oprávnění, je oprávněn požádat o vrácení řidičského oprávnění nejdříve po uplynutí:"
+929,RP1108028,396,6,2,c,0,,"Řidič, který dosáhl 12 bodů a pozbyl řidičské oprávnění, musí při podání žádosti o vrácení řidičského oprávnění:"
+930,RP1108030,396,6,2,c,0,,"Zákaz účasti na sportovních a podobných akcích, jestliže by jimi mohla být ohrožena bezpečnost silničního provozu, nejde-li o akce pořádané v souladu s rozhodnutím příslušného správního úřadu o zvláštním užívání pozemní komunikace:"
+931,RP1108031,396,6,2,b,0,,"Je-li důvodné podezření, že motorové vozidlo bylo užito při nepovolené sportovní akci na pozemní komunikaci:"
+932,RP1108001,397,6,2,a,0,,"Policista může zabránit v jízdě motorovému vozidlu použitím technického prostředku (tzv. botičky) nebo odtažením vozidla, jestliže:"
+933,RP1512001,397,6,2,a,0,,"Dálnice, silnice a místní komunikace jsou sjízdné, jestliže umožňují bezpečný pohyb silničních a jiných vozidel přizpůsobený:"
+934,RP2202026,397,6,2,b,1,,Řidič vozidla na snímku:
+935,RP2210031,398,6,2,a,1,,V případě porušení povinnosti uzavřít pojištění odpovědnosti za újmu způsobenou provozem vozidla (tzv. povinné ručení):
+936,RP2210032,399,6,2,a,1,,V případě vzniku újmy způsobené provozem vozidla bez platného pojištění odpovědnosti za újmu způsobenou provozem vozidla (tzn. vozidlem bez tzv. povinného ručení) poškozený:
+937,RP2303016,400,6,2,a,1,,"Může řidič s řidičským oprávněním skupiny B s harmonizovaným kódem 96 řídit soupravu vozidel,kdy osobní automobil má největší povolenou hmotnost 3 050 kg a okamžitou hmotnost 2 500 kg a přípojné vozidlo má největší povolenou hmotnost 1 650 kg a okamžitou hmotnost 900 kg?"
+938,RP2303018,401,6,2,a,1,,"Jakého řidičského oprávnění musí být řidič držitelem při řízení soupravy osobního automobilu s přípojným vozidlem, když největší povolená hmotnost osobního automobilu je 2 500 kg a největší povolená hmotnost přívěsu je 1 800 kg?"
+939,RP2303019,401,6,2,b,1,,"Může řidič s řidičským oprávněním skupiny D řídit autobus s přívěsem na přepravu jízdních kol,který má největší povolenou hmotnost 900 kg?"
+940,RP2306020,402,6,2,a,1,,Držitel řidičského oprávnění skupiny A1 smí řídit také:
+941,RP2306021,402,6,2,a,1,,Držitel řidičského oprávnění skupiny A2 smí řídit také:
+942,RP2306022,403,6,2,b,1,,Držitel řidičského oprávnění skupiny A2 smí mimo jiné řídit:
+943,RP2310001,404,6,2,b,1,,"Smí řidič s řidičským oprávněním skupiny B řídit soupravu vozidel, kdy osobní automobil má největší povolenou hmotnost 2 050 kg a provozní hmotnost 1 500 kg a přípojné vozidlo má největší povolenou hmotnost 1 650 kg a provozní hmotnost 900 kg?"
+944,RP2403006,405,6,2,b,1,,"Kde si řidič může požádat o vydání karty řidiče sloužící pro zaznamenávání doby řízení, bezpečnostních přestávek a doby odpočinku?"
+945,RP2403007,405,6,2,a,1,,Největší povolené rozměry vozidel a jízdních souprav:
+946,RP2403015,406,6,2,b,1,,Řidič vozidla vybaveného zvláštním výstražným světlem oranžové barvy smí tohoto světla užívat:
+947,RP2403016,406,6,2,a,1,,Kde a kdy nejpozději musí řidič požádat o obnovu karty řidiče?
+948,RP2403017,407,6,2,c,1,,"Užitím karty řidiče, která byla vydána jiné osobě, nebo užitím karty řidiče, která byla nahlášena jako ztracená nebo odcizená, spáchal řidič přinejmenším přestupek, za který mu může být:"
+949,RP1108027,407,6,2,a,0,,Na výzvu policisty je řidič povinen podrobit vozidlo kontrole technického stavu vozidla. Zjistí-li se při této kontrole vážná nebo nebezpečná závada
+950,RP0605256,408,7,2,a,0,,"Na vozovce je velká kaluž vody, kterou s motocyklem musíte projet. Jak se zachováte?"
+951,RP0804003,408,7,2,a,0,,"Pokud nepřetržitě řídíte vozidlo o celkové hmotnosti 16 t, musíte zařadit bezpečnostní přestávku nejpozději:"
+952,RP0606258,408,7,2,a,0,,Může řidič číst za jízdy z mapy?
+953,RP0604175,408,7,2,a,0,,"Ve výhledu z motorového vozidla vidíte děti, které si hrají na chodníku. Jak se zachováte?"
+954,RP0605147,408,7,2,c,0,,Prodleva brzd:
+955,RP0605448,409,7,2,a,0,,Přilnavost mezi pneumatikou a povrchem vozovky je závislá na:
+956,RP0605444,409,7,2,a,0,,Přetáčivý smyk u vozidla s pohonem zadních kol a manuální převodovkou budete řešit:
+957,RP0605463,409,7,2,a,0,,Příčinou vzniku aquaplaningu je:
+958,RP0605446,409,7,2,a,0,,Při zapojování vozidel do soupravy:
+959,RP0606456,409,7,2,a,0,,"Používání ochranné výstroje jako rukavic, bot a vhodného oblečení:"
+960,RP0605428,410,7,2,a,0,,Řidič nesmí přepravovat na druhém sedadle motocyklu:
+961,RP0605429,410,7,2,c,0,,Motocykl bez postranního vozíku:
+962,RP0605430,410,7,2,c,0,,Moped:
+963,RP0605431,410,7,2,c,0,,Motocykl s postranním vozíkem:
+964,RP0605425,410,7,2,c,0,,Čím je rychlost jízdy motocyklu vyšší:
+965,RP0606267,410,7,2,a,0,,"Pokud je při jízdě na motocyklu nezbytné v nájezdu do zatáčky brzdit, potom je nejvhodnější:"
+966,RP0605405,410,7,2,a,0,,Kdy je efektivní používat tempomat?
+967,RP0605407,411,7,2,a,0,,Při výměně pravého předního kola nákladního vozidla se nejlépe zabrání nežádoucímu pohybu vozidla:
+968,RP0605408,411,7,2,a,0,,Jak při výměně pravého předního kola nejlépe zajistíte vozidlo před nežádoucím pohybem:
+969,RP0605414,411,7,2,a,0,,Jaké důsledky mohou mít síly působící na náklad při průjezdu zatáčkou?
+970,RP0605423,411,7,2,a,0,,Při jízdě v obytné zóně se před Vaším vozidlem náhle objeví kutálející se míč. Jak byste měli reagovat?
+971,RP0605409,412,7,2,a,0,,Při jízdě v obci se před Vaším vozidlem náhle objeví kutálející se míč. Jak byste měli reagovat?
+972,RP0605410,412,7,2,a,0,,Při jízdě se před Vaším vozidlem zpoza parkujících aut náhle objeví kutálející se míč. Jak byste měli reagovat?
+973,RP0605411,412,7,2,a,0,,"Jaké důsledky mohou mít síly působící při průjezdu zatáčkou na větší náklad, který přepravujete na střešním nosiči zavazadel vozidla?"
+974,RP0605413,412,7,2,a,0,,"Pokud kontrolka směrových světel bliká výrazně rychleji než obvykle, může být příčinou:"
+975,RP0605387,412,7,2,a,0,,Za jízdy na motocyklu je řidič povinen:
+976,RP0605388,413,7,2,b,0,,Řidič motocyklu nebo mopedu si za jízdy musí chránit zrak:
+977,RP0605389,413,7,2,b,0,,"Může řidič motocyklu přepravovat osobu, která nedosáhne nohama na stupačky?"
+978,RP0605392,413,7,2,b,0,,Co se rozumí aktivní bezpečností vozidla?
+979,RP0605393,413,7,2,a,0,,Co se rozumí pasivní bezpečností vozidla?
+980,RP0605394,413,7,2,b,0,,Mezi prvky pasivní bezpečnosti patří:
+981,RP0605395,413,7,2,a,0,,Airbagy:
+982,RP0605396,413,7,2,b,0,,Pohon všech kol zajišťuje automobilu zejména:
+983,RP0605398,414,7,2,c,0,,Přípojné vozidlo je:
+984,RP0605399,414,7,2,c,0,,Mezi prvky aktivní bezpečnosti patří:
+985,RP0605400,414,7,2,a,0,,Mezinárodní silniční doprava je:
+986,RP0605402,414,7,2,a,0,,"Může být schopnost k řízení vozidla ovlivněna i po požití malého množství alkoholu, např. půl litru desetistupňového piva?"
+987,RP1006011,414,7,2,a,0,,Za protiprávní jednání při přepravě nebezpečného nákladu se považuje:
+988,RP0605417,415,7,2,a,0,,"Vozidlo, které přepravuje nebezpečný náklad:"
+989,RP0605434,415,7,2,a,0,,Jaká je možná příčina vzniku nebezpečí pádu motocyklu v zatáčkách?
+990,RP0605435,415,7,2,b,0,,Jaká je častá příčina vzniku nebezpečí pádu motocyklu v zatáčkách?
+991,RP0605415,415,7,2,a,0,,Na dálnici musíte počítat se silným bočním větrem především:
+992,RP0605416,415,7,2,b,0,,Na dálnici musíte počítat se silným bočním větrem především:
+993,RP0605437,415,7,2,a,0,,Za minimální bezpečnou vzdálenost mezi za sebou jedoucími vozidly je zpravidla považován:
+994,RP0605439,416,7,2,b,0,,Brzdná dráha jízdní soupravy složené z motorového vozidla a brzděného přívěsu je v porovnání s brzdnou drahou samotného motorového vozidla:
+995,RP0605440,416,7,2,a,0,,Brzdná dráha jízdní soupravy s brzděným přívěsem je v porovnání s brzdnou drahou soupravy s nebrzděným přívěsem o stejné hmotnosti:
+996,RP0605441,416,7,2,a,0,,Zvýšené riziko ztráty přilnavosti pneumatik a následného smyku za deště hrozí:
+997,RP0605453,416,7,2,a,0,,Správný tlak huštění pneumatik se zjišťuje:
+998,RP0606451,416,7,2,b,0,,Co může vést ke smyku vozidla při průjezdu zatáčkami?
+999,RP0605459,416,7,2,b,0,,Co může vést ke smyku vozidla při průjezdu zatáčkami?
+1000,RP0812012,416,7,2,b,0,,Smyk vozidla při průjezdu zatáčkou může způsobit?
+1001,RP0812013,417,7,2,a,0,,"Musíte být opatrní, chcete-li použít k jízdě vozidlo, se kterým jedete poprvé?"
+1002,RP0812014,417,7,2,a,0,,"Je zapotřebí být opatrný, pokud řídíte poprvé vozidlo,které neznáte?"
+1003,RP0812015,417,7,2,a,0,,"Pokud začne pršet, musí se motocyklista připravit na:"
+1004,RP0606450,417,7,2,a,0,,Jaké nebezpečí hrozí při jízdě na mokré dlažbě?
+1005,RP0812009,417,7,2,a,0,,Jaké nebezpečí hrozí při jízdě s motocyklem na mokré dlažbě?
+1006,RP0812010,417,7,2,a,0,,Přetížení nákladního vozidla lze předejít:
+1007,RP0812011,417,7,2,a,0,,"S čím musíte počítat v případě, že je náklad nerovnoměrně rozložen?"
+1008,RP0606268,418,7,2,b,0,,Ovlivňují síly působící na náklad při průjezdu zatáčkou bezpečnost jízdy?
+1009,RP0605536,418,7,2,b,0,,Při dvojnásobném zvýšení rychlosti působí na řidiče i motocykl v zatáčce:
+1010,RP0605561,418,7,2,b,0,,Na co je třeba dbát při nakládání sypkého materiálu?
+1011,RP0606354,418,7,2,b,0,,Co může vést ke smyku motocyklu při průjezdu zatáčkami?
+1012,RP0606355,418,7,2,a,0,,Ložný prostor nákladního přívěsu traktoru:
+1013,RP0606164,418,7,2,c,0,,"Když zvýšíte rychlost jízdy na dvojnásobek (např. z 50 km/h na 100 km/h), prodlouží se tím brzdná dráha Vašeho vozidla na suché vozovce:"
+1014,RP0606218,419,7,2,a,0,,Vozidlo s vysokou plachtovou nástavbou je zvlášť citlivé na boční vítr pokud:
+1015,RP0606274,419,7,2,a,0,,Přilnavost pneumatik snižuje:
+1016,RP0606275,419,7,2,a,0,,"Sníh, náledí nebo rozbředlý sníh na vozovce vyžadují:"
+1017,RP0606276,419,7,2,a,0,,Vzduchový vír nebo náraz vzniklý při předjíždění:
+1018,RP0606277,419,7,2,a,0,,Před vjetím na krajnici:
+1019,RP0606220,420,7,2,a,1,,Při přepravě nákladu na střešním nosiči zavazadel:
+1020,RP0606233,420,7,2,c,0,,Při jízdě na motocyklu za mokra se povrch vodorovného značení přechodů pro chodce nebo jízdních pruhů:
+1021,RP0606234,420,7,2,b,0,,Smyku předního kola v zatáčce a tím způsobenému pádu motocyklu předejdeme:
+1022,RP0606235,421,7,2,a,0,,"Správně jedoucí motocyklista projíždí zatáčkou tak, aby:"
+1023,RP0606236,421,7,2,a,0,,Při rychlosti 100 km/h je délka brzdné dráhy Vašeho vozidla oproti brzdné dráze při rychlosti 50 km/h:
+1024,RP0606237,421,7,2,a,0,,Častou příčinou vzniku dopravních nehod při jízdě na dálnici je:
+1025,RP1401151,421,7,2,a,0,,Při prudkém sešlápnutí brzdového pedálu vozidla bez protiblokovacího systému brzd (ABS) na náledí dojde:
+1026,RP0606293,421,7,2,b,0,,Těhotné ženy:
+1027,RP0606322,422,7,2,a,1,,Chystáte se předjet cyklistu. Bude vám stačit boční odstup od cyklisty přibližně 50 cm?
+1028,RP0606323,422,7,2,a,0,,Za jízdy v noci se vám náhle v dálkových světlech objeví lesní zvěř. Jak se zachováte?
+1029,RP0606324,422,7,2,a,0,,Častou příčinou těžkých nehod na dálnici při předjíždění je:
+1030,RP0606325,422,7,2,a,0,,Ve výhledu z motorového vozidla vidíte skupinu dětí na chodníku. Jak se zachováte?
+1031,RP0606326,423,7,2,b,0,,Při zvyšování rychlosti jízdy se zorné pole řidiče:
+1032,RP0606327,423,7,2,a,0,,Při začínajícím drobném dešti se snížení přilnavosti pneumatik nejvýrazněji projeví na vozovce:
+1033,RP0606329,423,7,2,a,0,,Při jízdě vozidla po krajnici:
+1034,RP0606330,423,7,2,c,0,,Řidič jedoucí před Vámi dává výstražné světelné znamení. Jak se zachováte?
+1035,RP0606331,423,7,2,a,0,,Zvukové výstražné znamení smí řidič ve vztahu k životnímu prostředí použít:
+1036,RP0606332,423,7,2,a,0,,Při přepravě sypkého materiálu musí řidič:
+1037,RP0606334,424,7,2,a,0,,Při přepravě vozidlem hromadné dopravy osob cestující:
+1038,RP0606335,424,7,2,a,0,,Při řízení vozidla hromadné dopravy osob řidič:
+1039,RP0606386,424,7,2,a,0,,Častou příčinou těžkých nehod na dálnici je:
+1040,RP0606390,424,7,2,a,0,,Je velmi horký den. Co můžete jako řidič motocyklu očekávat na silnici?
+1041,RP0606392,424,7,2,b,0,,Řidič vozidla jedoucího před vámi zřejmě zapomněl vypnout znamení o změně směru jízdy vlevo. Jak se zachováte?
+1042,RP0606399,424,7,2,c,0,,"Jedete za autobusem, který zastavuje v zastávce při pravém okraji vozovky. Jak se zachováte?"
+1043,RP0606363,425,7,2,b,0,,Jedete za pomalu jedoucím vozidlem autoškoly. Jak se zachováte?
+1044,RP0606412,425,7,2,b,0,,"Jedete za hustého deště za nákladním vozidlem, které intenzivně znečišťuje Vaše přední okno. Jak se zachováte?"
+1045,RP0606413,425,7,2,a,0,,Projíždíte podél pastviny s pasoucím se dobytkem. Měl(a) byste:
+1046,RP0606414,425,7,2,c,0,,Předjíždíte jezdce na koni. Před zahájením předjíždění:
+1047,RP0606421,425,7,2,a,0,,"Ve výhledu z motorového vozidla vidíte děti, které si hrají na chodníku. Jak se zachováte?"
+1048,RP0606423,426,7,2,c,0,,"Řidič vozidla, které je vybaveno zvláštním výstražným světlem oranžové barvy, smí tohoto světla užívat:"
+1049,RP0606426,426,7,2,a,0,,"Co se rozumí pod pojmem ""defenzivní způsob jízdy""?"
+1050,RP1401134,426,7,2,a,0,,Je silný dešť důvodem ke snížení rychlosti jízdy?
+1051,RP0808002,426,7,2,a,0,,Chodec na přechodu pro chodce signalizuje úmysl přejít vozovku mávnutím bílou slepeckou holí ve směru přecházení. Jak se zachováte?
+1052,RP0808014,427,7,2,a,1,,Při míjení osvětlených vozidel řidič musí:
+1053,RP0810001,427,7,2,a,0,,Při jízdě na dálnici jste se stali s vaším automobilem účastníkem dopravní nehody. V jakém pořadí budete postupovat?
+1054,RP0810002,428,7,2,a,0,,Silniční dopravou pro cizí potřeby se rozumí:
+1055,RP0810007,428,7,2,a,0,,Silniční linkovou osobní dopravou se rozumí:
+1056,RP1006007,428,7,2,a,0,,Snížit spotřebu paliva vozidla lze:
+1057,RP1104008,428,7,2,b,0,,Protiblokovací brzdový systém (ABS):
+1058,RP2202010,429,7,2,c,1,,Řidič vozidla z výhledu:
+1059,RP2202035,429,7,2,a,1,,Řidič vozidla z výhledu:
+1060,RP2210014,430,7,2,a,1,,Dodržel řidič červeného nákladního automobilu při rychlosti 72 km/h (20m/s) bezpečnou vzdálenost za vozidlem jedoucím před ním?
+1061,RP2210018,430,7,2,b,1,,Může telefonování za jízdy při použití Handsfree ovlivnit reakční dobu řidiče?
+1062,RP2210019,431,7,2,a,1,,Je minimální bezpečná vzdálenost mezi jedoucími vozidly zákonem přesně definována v metrech?
+1063,RP2210020,431,7,2,a,1,,Ovlivní ovládání navigačního systému vozidla za jízdy reakční dobu řidiče nutnou k vyřešení mimořádné události v provozu na pozemních komunikacích?
+1064,RP2210021,432,7,2,c,1,,Ovlivní připojování nabíječky k mobilnímu telefonu za jízdy reakční dobu řidiče nutnou k vyřešení mimořádné události v provozu na pozemních komunikacích?
+1065,RP2210023,433,7,2,b,1,,Může ovlivnit nevhodné obutí řidiče reakční dobu nutnou k vyřešení mimořádné události v provozu na pozemních komunikacích?
+1066,RP2210024,433,7,2,a,1,,Může ovlivnit používání nevhodného obutí za jízdy reakční dobu řidiče nutnou k řešení situací v provozu na pozemních komunikacích?
+1067,RP2210025,434,7,2,b,1,,Může ovlivnit nevhodně zabezpečené zvíře za jízdy reakční dobu řidiče a čas nutný k vyřešení mimořádné události v provozu na pozemních komunikacích?
+1068,RP2210026,434,7,2,a,1,,"Za snížené viditelnosti, deště a zhoršených klimatických podmínek je bezpečný odstup za vpředu jedoucím vozidlem?"
+1069,RP2210027,435,7,2,c,1,,Nedodržení bezpečné vzdálenosti za vpředu jedoucím vozidlem je v ČR:
+1070,RP2210028,435,7,2,c,1,,"Jakou metodou lze v případě krizové situace minimalizovat brzdnou dráhu na většině povrchů vozovky s vozidlem, které je vybaveno ABS?"
+1071,RP2210029,436,7,2,a,1,,Jakým způsobem lze určit optimální bezpečnou vzdálenost za vpředu jedoucím vozidlem?
+1072,RP2210030,437,7,2,c,1,,"Jakým způsobem systém Front assist (systém zabraňující, nebo snižující následky čelního střetu) pomáhá v krizové situaci?"
+1073,RP2210036,438,7,2,b,1,,V rámci dodržování bezpečné a defenzivní jízdy (například na dovolenou či služební cestu) by měl řidič vozidla z výhledu ve vyobrazené dopravní situaci:
+1074,RP2210037,438,7,2,c,1,,Systém ESC (ESP):
+1075,RP2210038,439,7,2,a,1,,Airbag:
+1076,RP2210040,439,7,2,a,1,,Ovlivní používání zkrášlovacích prostředků za jízdy reakční dobu řidiče nutnou ke sledování a řešení situací v provozu na pozemních komunikacích?
+1077,RP2210041,440,7,2,b,1,,Ovlivní konzumace potravin za jízdy reakční dobu řidiče nutnou k vyřešení mimořádné události v provozu na pozemních komunikacích?
+1078,RP2303012,440,7,2,a,1,,Může být přetížení nákladního vozidla při přepravě nákladu nebezpečné?
+1079,RP2303030,441,7,2,b,1,,Při přepravě dětí a jejich umístění do dětské autosedačky je důležité zejména dbát na:
+1080,RP2303032,442,7,2,a,1,,Kdy je nutné vypnout čelní airbag před sedadlem spolujezdce s ohledem na přepravu dětí v zádržném systému?
+1081,RP2306004,443,7,2,b,1,https://etesty.md.gov.cz/mediacontent/2068,Při průjezdu levotočivé zatáčky s ohledem na zásady bezpečné jízdy řidič motocyklu
+1082,RP2306005,444,7,2,a,1,https://etesty.md.gov.cz/mediacontent/2069,Pro optimální průjezd pravotočivou zatáčkou s ohledem na zásady bezpečné jízdy najíždí řidič motocyklu do zatáčky
+1083,RP2306012,445,7,2,b,1,,S jakým rizikem může řidič počítat při jízdě za označeným výcvikovým vozidlem autoškoly?
+1084,RP2306013,445,7,2,c,1,,Ve vyobrazené dopravní situaci by měl řidič nákladního automobilu nebo autobusu v obci:
+1085,RP2306019,446,7,2,c,0,,Mezi prvky pasivní bezpečnosti při jízdě na motocyklu patří:
+1086,RP2306029,446,7,2,b,1,,"Jedete za dvěma motocykly, jejichž řidiči používají označení “L” (autoškola). Je vzhledem k bezpečnosti silničního provozu vhodné se zařazovat při předjíždění mezi tato vozidla?"
+1087,RP2306030,447,7,2,c,1,,Smí řidič vozidla z výhledu přejíždět podélnou čáru souvislou při předjíždění cyklisty?
+1088,RP2306035,447,7,2,a,1,,Řidič vozidla hromadné dopravy osob by měl s ohledem na nevidomé osoby ve vyobrazené dopravní situaci zastavit.
+1089,RP2306039,448,7,2,b,0,,"Při vyhýbání se překážce na motocyklu, směřuje pohled řidiče:"
+1090,RP2306040,448,7,2,a,0,,Při otáčení se s motocyklem se řidič dívá:
+1091,RP2306041,448,7,2,b,1,,Při průjezdu zatáčkou na motocyklu:
+1092,RP2306042,449,7,2,a,1,,Při průjezdu mírné zatáčky na motocyklu:
+1093,RP2306043,449,7,2,c,1,,Při průjezdu mírné zatáčky na motocyklu:
+1094,RP2306044,449,7,2,a,0,,Řidič motocyklu před zastavením:
+1095,RP2306045,450,7,2,b,1,,Jak může řidič snížit riziko střetu s projíždějícím cyklistou při vystupovaní z vozidla?
+1096,RP2306046,451,7,2,a,1,,Řidič nákladního automobilu nebo autobusu ve vyobrazené dopravní situaci musí předvídat:
+1097,RP2403001,451,7,2,a,0,,"Co se rozumí pod pojmem ""defenzivní jízda""?"
+1098,RP2403004,452,7,2,c,1,,Jakým způsobem může ovlivnit výhled z vozidla sloupek mezi čelnim sklem a bočním oknem?
+1099,RP2403009,452,7,2,a,3,,Který z uvedených sdělovačů informuje řidiče motorového vozidla o rozsvícených obrysových světlech?
+1100,RP2403010,453,7,2,a,3,,Který z uvedených sdělovačů informuje řidiče motorového vozidla o rozsvícených potkávacích světlech?
+1101,RP2403011,453,7,2,a,3,,Který z uvedených sdělovačů informuje řidiče motorového vozidla o rozsvícených dálkových světlech?
+1102,RP2403012,454,7,2,a,3,,Který z uvedených sdělovačů informuje řidiče motorového vozidla o rozsvícených předních mlhových světlech?
+1103,RP2403013,454,7,2,a,3,,Který z uvedených sdělovačů informuje řidiče motorového vozidla o rozsvícených zadních mlhových světlech?
+1104,RP2403014,455,7,2,a,3,,Který z uvedených sdělovačů informuje řidiče motorového vozidla o závadě brzdového systému?
+1105,RP2407024,455,7,2,b,0,,Mezi prvky aktivní bezpečnosti při jízdě na motocyklu patří:
+1106,RP0810008,455,7,2,b,0,,U parkovací brzdy vzduchotlakých brzd s pružinovým brzdovým válcem zajišťuje odbrzdění:
+1107,RP0604245,456,8,1,a,0,,Zraněný si po dopravní nehodě stěžuje na bolesti břicha a pocit žízně:
+1108,RP0605237,456,8,1,b,0,,První pomoc je povinen poskytnout:
+1109,RP0606299,456,8,1,a,0,,"Hrozí trestní postih, pokud neposkytnete první pomoc?"
+1110,RP0904008,456,8,1,b,0,,Správná frekvence stlačení hrudní kosti při srdeční masáži je u dospělého:
+1111,RP0904012,456,8,1,a,0,,Rychlou zdravotnickou záchranou službu přivoláme na telefonním čísle:
+1112,RP0904016,456,8,1,b,0,,Při úrazu hlavy nejvíce poraněného ohrožuje:
+1113,RP1007061,456,8,1,b,0,,Správná frekvence stlačení hrudní kosti při srdeční masáži je u dospělého:
+1114,RP1007062,457,8,1,b,0,,"Jak budete postupovat u zraněného v bezvědomí, který nedýchá a opakovaně se Vám nedaří uvolnit jeho dýchací cesty:"
+1115,RP1305001,457,8,1,b,0,,Správná frekvence stlačení hrudní kosti při srdeční masáži je u dospělého:
+1116,RP1102001,457,8,1,b,0,,"Jak se zachováte při kolapsovém stavu, kdy postižený upadne a ztrácí vědomí?"
+1117,RP1102002,457,8,1,b,0,,Kdy zahájíte zevní srdeční masáž:
+1118,RP1102006,457,8,1,c,0,,U dopravní nehody s poraněním voláme jako první:
+1119,RP1102008,457,8,1,b,0,,"Poraněný se po dopravní nehodě domáhá tekutin, jak se zachováte:"
+1120,RP1102009,457,8,1,b,0,,Při umělém dýchání z plic do plic u dospělého:
+1121,RP1102010,458,8,1,b,0,,"Jak budete postupovat, jste-li sami a opakovaně se Vám nedaří zajistit dýchací cesty:"
+1122,RP1102011,458,8,1,a,0,,U poraněného v hlubokém bezvědomí a bezdeší nastávají nezvratné změny mozkové tkáně do:
+1123,RP1102012,458,8,1,b,0,,"Při poranění motorkáře, který je v bezvědomí a nedýchá:"
+1124,RP1102013,458,8,1,b,0,,Při úrazu hlavy s drobnějším viditelným krvácením nejvíce poraněného ohrožuje:
+1125,RP1102014,458,8,1,a,0,,Při provádění zevní srdeční masáže je správné stlačení hrudní kosti asi o:
+1126,RP1102015,458,8,1,a,0,,"Jak budete postupovat u poraněného, který má po pádu z motocyklu zlomenou dolní končetinu a reaguje na oslovení:"
+1127,RP1102016,459,8,1,b,0,,"Poraněný je v bezvědomí, leží na zádech a zatím dýchá. Náhle začne zvracet. Jak budete postupovat:"
+1128,RP1102018,459,8,1,a,0,,"Hrozí trestní postih, pokud neposkytnete první pomoc:"
+1129,RP1102019,459,8,1,b,0,,"Pokud vidíte, že účastník nehody masivně krvácí:"
+1130,RP1102020,459,8,1,a,0,,Jak zjistíte stav vědomí pacienta:
+1131,RP1102021,459,8,1,b,0,,"Jak jednoznačně zjistíte, že poraněný dýchá:"
+1132,RP1102022,459,8,1,a,0,,Jak zajistíte průchodnost dýchacích cest:
+1133,RP1102023,460,8,1,b,0,,Po zahájení resuscitace je nejdůležitější:
+1134,RP1102024,460,8,1,b,0,,"Jste svědek dopravní nehody, na místě jsou dva zranění, z nichž jeden je v bezvědomí, druhý při vědomí, ale výrazně krvácí. Jaký bude Váš postup?"
+1135,RP1102025,460,8,1,b,0,,"Zjistíte, že poraněný má v ráně zabodnuté cizí těleso. Co uděláte?"
+1136,RP1102026,460,8,1,b,0,,Poraněný je při vědomí a velmi silně krvácí z rány na krku. Co uděláte?
+1137,RP1102027,460,8,1,c,0,,"Poraněný je při vědomí a stěžuje si na silnou bolest v oblasti zad, eventuálně na brnění nebo necitlivost dolních končetin. Jaké by mohl mít poranění?"
+1138,RP1102028,460,8,1,a,0,,Poraněný je v bezvědomí a dýchá. Jakou pomoc mu poskytnete?
+1139,RP1102029,461,8,1,a,0,,Pro kvalitně prováděnou srdeční masáž je nejdůležitější
+1140,RP1108004,461,8,1,b,0,,U poraněného s podezřením na úraz páteře:
+1141,RP1309001,461,8,1,b,0,,Pří zevní srdeční masáži

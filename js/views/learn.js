@@ -7,6 +7,7 @@ export default async function mount(el) {
   el.innerHTML = `
     <h1>📚 ${esc(tx('Learn', 'Učení'))}</h1>
     <div class="grid g2">
+      ${tile('#/learn/etest', '🏛️', 'E-test', tx('The official question gazette (8 Oct 2026): 1141 questions in PDF order, videos, Czech keywords, English translation', 'Oficiální věstník otázek (8. 10. 2026): 1141 otázek v pořadí PDF, videa, klíčová slova, anglický překlad'), `<span class="badge green">${esc(tx('new', 'nové'))}</span>`)}
       ${tile('#/learn/rules', '📖', tx('Rules & laws', 'Pravidla a zákony'), tx('16 chapters as slides: priority, speed, parking, lights, accidents, first aid, points …', '16 kapitol jako slajdy: přednost, rychlost, stání, světla, nehody, první pomoc, body …'))}
       ${tile('#/learn/signs', '🛑', tx('Road signs & markings', 'Dopravní značky a značení'), tx(`${signs.length} signs with Czech and English names, search and quiz`, `${signs.length} značek s českým a anglickým názvem, hledání a kvíz`))}
       ${tile('#/learn/study', '🧠', tx('Question trainer (Anki-style)', 'Trenažér otázek (jako Anki)'), tx(`${qs.length} exam questions with spaced repetition`, `${qs.length} zkušebních otázek s opakováním v intervalech`))}

@@ -1,13 +1,15 @@
 import { tx, esc, getLang } from '../i18n.js';
 import { store } from '../store.js';
 import { load, TOPICS } from '../data.js';
-import { ensureLang, qv, perm, imgTag } from '../qlang.js';
+import { ensureLang, qv, perm, imgTag, qText, optText, withKw, setHtml } from '../qlang.js';
+import { loadEtest, CH } from '../etest.js';
 import { buildExam, getFormat } from '../examgen.js';
 import { grade } from './study.js';
 
 const pts = (q) => q.p || 1;
 const examLen = () => (store.get('examLen', 50) === 25 ? 25 : 50);
-const topicName = (t) => (TOPICS[t] ? TOPICS[t][getLang() === 'cs' ? 2 : 1] : t);
+const NAMES = { ...TOPICS, ...CH };
+const topicName = (t) => (NAMES[t] ? NAMES[t][getLang() === 'cs' ? 2 : 1] : t);
 const fmtTime = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 
 export default async function mount(el, [key]) {
@@ -19,7 +21,11 @@ export default async function mount(el, [key]) {
   const saveKey = `exam:${key}:${LEN}`;
   const lastKey = `last:${key}`;              // last finished attempt; survives starting a new one or changing length
   let ex = store.get(saveKey, null);          // {nums, perms, ans, idx, end}
-  const qsAll = await load('questions');
+  const E = key.startsWith('etest');          // mocks drawn from the official e-test bank
+  const qsAll = E ? (await loadEtest()).qs : await load('questions');
+  const listHref = E ? '#/test/etest' : '#/test/theory';
+  const srsKey = E ? 'esrs' : 'srs';
+  let kwOpen = false;
   const byN = new Map(qsAll.map((q) => [q.n, q]));
   let timer = null;
 
@@ -34,8 +40,8 @@ export default async function mount(el, [key]) {
     ex = store.get(saveKey, null);
     const resume = ex && !ex.done && ex.end > Date.now();
     const last = store.get(lastKey, null);
-    const title = /^\d+$/.test(key) ? `${tx('Mock exam', 'Modelový test')} ${Number(key) + 1}` : ({ random: tx('Random exam', 'Náhodný test'), tricky: tx('Tricky questions', 'Záludné otázky'), mistakes: tx('My mistakes', 'Moje chyby') }[key] || key);
-    el.innerHTML = `<div class="crumbs"><a href="#/test/theory">${esc(tx('Theory exam', 'Teoretická zkouška'))}</a> › ${esc(title)}</div>
+    const title = /^\d+$/.test(key) ? `${tx('Mock exam', 'Modelový test')} ${Number(key) + 1}` : ({ random: tx('Random exam', 'Náhodný test'), tricky: tx('Tricky questions', 'Záludné otázky'), mistakes: tx('My mistakes', 'Moje chyby'), 'etest-random': tx('E-test random mock', 'E-test – náhodný test'), 'etest-mistakes': tx('E-test: my mistakes', 'E-test – moje chyby') }[key] || key);
+    el.innerHTML = `<div class="crumbs"><a href="${listHref}">${esc(E ? 'E-test' : tx('Theory exam', 'Teoretická zkouška'))}</a> › ${esc(title)}</div>
       <div class="card result"><h1>${esc(title)}</h1>
         <p>${esc(introLine())}</p>
         <p class="muted">${esc(tx('You can jump between questions and change answers until you finish. The timer keeps running if you reload the page.', 'Mezi otázkami můžete přeskakovat a odpovědi měnit až do ukončení. Časovač běží dál, i když stránku obnovíte.'))}</p>
@@ -54,14 +60,15 @@ export default async function mount(el, [key]) {
     const paint = () => {
       const i = ex.idx, q = byN.get(ex.nums[i]), v = qv(q), p = ex.perms[i];
       const left = Math.max(0, Math.round((ex.end - Date.now()) / 1000));
-      el.innerHTML = `
+      setHtml(el, `
         <div class="examtop"><b>${i + 1}/${total}</b><span class="badge">${esc(topicName(q.t))}</span><span class="badge ${pts(q) === 4 ? 'red' : ''}">${pts(q)} ${esc(tx(pts(q) === 1 ? 'pt' : 'pts', pts(q) === 1 ? 'b.' : 'b.'))}</span><span class="sp"></span>
           <span class="timer ${left < 300 ? 'low' : ''}" id="tm">⏱ ${fmtTime(left)}</span><button class="btn sm pri" id="finish">${esc(tx('Finish', 'Ukončit'))}</button></div>
-        <div class="card qcard">${imgTag(q)}<div class="qtext">${esc(v.q)}</div>
-          <div class="opts">${p.map((oi, k) => `<button class="opt ${ex.ans[i] === oi ? 'sel' : ''}" data-k="${k}"><span class="l">${'ABC'[k]}</span><span>${esc(v.o[oi])}</span></button>`).join('')}</div></div>
+        <div class="card qcard">${withKw(q, `${imgTag(q)}${qText(q, v)}
+          <div class="opts">${p.map((oi, k) => `<button class="opt ${ex.ans[i] === oi ? 'sel' : ''}" data-k="${k}"><span class="l">${'ABC'[k]}</span>${optText(q, v, oi)}</button>`).join('')}</div>`, !kwOpen)}</div>
         <div class="sticky-actions"><button class="btn" id="prev" ${i === 0 ? 'disabled' : ''}>‹ ${esc(tx('Previous', 'Předchozí'))}</button>
           <button class="btn pri" id="next" ${i === total - 1 ? 'disabled' : ''}>${esc(tx('Next', 'Další'))} ›</button></div>
-        <div class="qnav" style="margin-top:14px">${ex.nums.map((_, j) => `<button class="${ex.ans[j] != null ? 'done' : ''} ${j === i ? 'cur' : ''}" data-j="${j}">${j + 1}</button>`).join('')}</div>`;
+        <div class="qnav" style="margin-top:14px">${ex.nums.map((_, j) => `<button class="${ex.ans[j] != null ? 'done' : ''} ${j === i ? 'cur' : ''}" data-j="${j}">${j + 1}</button>`).join('')}</div>`);
+      el.querySelector('.kw details')?.addEventListener('toggle', (e) => { kwOpen = e.target.open; });
       el.querySelectorAll('.opt').forEach((b) => b.onclick = () => { ex.ans[i] = p[Number(b.dataset.k)]; store.set(saveKey, ex); paint(); });
       el.querySelector('#prev').onclick = () => { ex.idx--; store.set(saveKey, ex); paint(); window.scrollTo(0, 0); };
       el.querySelector('#next').onclick = () => { ex.idx++; store.set(saveKey, ex); paint(); window.scrollTo(0, 0); };
@@ -84,13 +91,13 @@ export default async function mount(el, [key]) {
     clearInterval(timer);
     const qs = ex.nums.map((n) => byN.get(n));
     let got = 0, max = 0; const wrong = [], byTopic = {};
-    const srs = store.get('srs', {});
+    const srs = store.get(srsKey, {});
     qs.forEach((q, i) => {
       const ok = ex.ans[i] === q.a; max += pts(q); if (ok) got += pts(q);
       const t = (byTopic[q.t] ??= { ok: 0, n: 0 }); t.n++; if (ok) t.ok++;
       if (!ok) { wrong.push(i); if (!ex.done) srs[q.n] = grade(srs[q.n], 'again'); }
     });
-    if (!ex.done) store.set('srs', srs);
+    if (!ex.done) store.set(srsKey, srs);
     const passPts = Math.ceil(max * fmt.passRatio);
     const score = got, passed = score >= passPts;
     const situationsMissed = qs.filter((q, i) => q.d === 'situations' && ex.ans[i] !== q.a).length;
@@ -106,15 +113,15 @@ export default async function mount(el, [key]) {
         <p class="muted">${esc(tx(`${qs.length - wrong.length} of ${qs.length} correct · ${passPts} points needed · ${max - score} points lost (max ${max - passPts} allowed)`, `${qs.length - wrong.length} z ${qs.length} správně · potřeba ${passPts} bodů · ztraceno ${max - score} b. (povoleno nejvýše ${max - passPts})`))}</p>
         ${situationsMissed >= 2 * (qs.length / fmt.paperSize) ?`<p class="fail"><b>${esc(tx('Traffic situations are worth 4 points each – missing too many of them fails the exam on its own.', 'Dopravní situace jsou za 4 body – příliš mnoho chyb v nich samo o sobě znamená neúspěch.'))}</b></p>` : ''}
         <div class="row" style="justify-content:center"><button class="btn pri" id="retry">${esc(tx('Retake', 'Opakovat'))}</button>
-          <a class="btn" href="#/test/theory/mistakes">${esc(tx('Practise my mistakes', 'Procvičit chyby'))}</a><a class="btn" href="#/test/theory">${esc(tx('All tests', 'Všechny testy'))}</a></div></div>
+          <a class="btn" href="#/test/theory/${E ? 'etest-mistakes' : 'mistakes'}">${esc(tx('Practise my mistakes', 'Procvičit chyby'))}</a><a class="btn" href="${listHref}">${esc(tx('All tests', 'Všechny testy'))}</a></div></div>
         <h2 style="margin-top:20px">${esc(tx('By topic', 'Podle témat'))}</h2>
-        <div class="grid g3">${Object.entries(byTopic).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n).map(([t, r]) => `<div class="card"><b>${esc((TOPICS[t]?.[0] || '') + ' ' + topicName(t))}</b>
+        <div class="grid g3">${Object.entries(byTopic).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n).map(([t, r]) => `<div class="card"><b>${esc((NAMES[t]?.[0] || '') + ' ' + topicName(t))}</b>
           <div class="bar" style="margin:8px 0"><i style="width:${(r.ok / r.n) * 100}%"></i></div><span class="muted">${r.ok}/${r.n}</span></div>`).join('')}</div>
         <h2 style="margin-top:20px">${esc(tx('Review', 'Přehled'))} (${wrong.length} ${esc(tx('wrong', 'špatně'))})</h2>
         <div class="feed">${(wrong.length ? wrong : []).map((i) => { const q = qs[i], v = qv(q), p = ex.perms[i];
-          return `<div class="card qcard"><div class="meta"><span class="badge">${esc(topicName(q.t))}</span><span>#${q.n}</span></div>${imgTag(q)}<div class="qtext">${esc(v.q)}</div>
-            <div class="opts">${p.map((oi, k) => `<div class="opt ${oi === q.a ? 'ok' : oi === ex.ans[i] ? 'bad' : ''}"><span class="l">${'ABC'[k]}</span><span>${esc(v.o[oi])}</span></div>`).join('')}</div>
-            ${ex.ans[i] == null ? `<span class="badge amber">${esc(tx('not answered', 'bez odpovědi'))}</span>` : ''}</div>`; }).join('') || `<div class="empty">🎉 ${esc(tx('Perfect – no mistakes!', 'Výborně – žádné chyby!'))}</div>`}</div>`;
+          return `<div class="card qcard"><div class="meta"><span class="badge">${esc(topicName(q.t))}</span><span>#${q.n}${E ? ` · ${q.id}` : ''}</span></div>${withKw(q, `${imgTag(q)}${qText(q, v, true)}
+            <div class="opts">${p.map((oi, k) => `<div class="opt ${oi === q.a ? 'ok' : oi === ex.ans[i] ? 'bad' : ''}"><span class="l">${'ABC'[k]}</span>${optText(q, v, oi, true)}</div>`).join('')}</div>
+            ${ex.ans[i] == null ? `<span class="badge amber">${esc(tx('not answered', 'bez odpovědi'))}</span>` : ''}`)}</div>`; }).join('') || `<div class="empty">🎉 ${esc(tx('Perfect – no mistakes!', 'Výborně – žádné chyby!'))}</div>`}</div>`;
       el.querySelector('#retry').onclick = () => { intro(); window.scrollTo(0, 0); };
     };
     view();

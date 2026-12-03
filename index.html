@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DrivingTest – Czech driving licence theory &amp; practice</title>
+<meta name="description" content="Learn the Czech road rules and signs, study the question bank like Anki, take mock theory exams and practise driving decisions in 3D. English and Czech.">
+<meta name="theme-color" content="#11457e">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/app.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.min.js", "three/addons/": "./vendor/three/" } }
+</script>
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/" aria-label="DrivingTest home">
+    <img src="img/icon.svg" alt="" width="30" height="30"><span>DrivingTest</span>
+  </a>
+  <nav id="nav" aria-label="Main"></nav>
+  <div class="tools">
+    <span class="region" id="region" title="More countries coming later">🌍 <b>CZ</b></span>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="cs" aria-pressed="false">CS</button>
+    </div>
+  </div>
+</header>
+<main id="app" tabindex="-1"><p class="loading">Loading…</p></main>
+<footer class="foot" id="foot"></footer>
+<noscript><p style="padding:2rem">DrivingTest needs JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "DrivingTest",
+  "short_name": "DrivingTest",
+  "description": "Czech driving licence theory and practice trainer",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#11457e",
+  "icons": [{ "src": "img/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

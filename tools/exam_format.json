@@ -1,0 +1,17 @@
+{
+  "count": 50, "papers": 2, "paperSize": 25, "minutes": 60, "maxPoints": 100, "passPoints": 86, "passRatio": 0.86,
+  "official": { "questions": 25, "minutes": 30, "maxPoints": 50, "passPoints": 43 },
+  "note_en": "Real exam: 25 questions, 30 min, 50 points, pass at 43 (max 7 points may be lost). Here a mock is TWO papers in a row (50 questions, 60 min, 100 points, pass at 86) – or pick the single 25-question real format. Each paper keeps the official mix and weights: rules 10×2 pts, safe driving 4×2, signs 3×1, traffic situations 3×4 (two missed = fail), vehicles 2×1, related laws 2×2, first aid 1×1.",
+  "note_cs": "Skutečná zkouška: 25 otázek, 30 min, 50 bodů, k úspěchu 43 (smíte ztratit nejvýše 7 bodů). Zde je modelový test DVĚ písemky za sebou (50 otázek, 60 min, 100 bodů, úspěch od 86) – nebo zvolte jednu písemku se 25 otázkami jako u zkoušky. Každá písemka má oficiální poměr a bodování: pravidla 10×2 b., bezpečná jízda 4×2, značky 3×1, dopravní situace 3×4 (dvě chyby = neprospěl), vozidla 2×1, související předpisy 2×2, první pomoc 1×1.",
+  "domains": { "rules": 10, "safe": 4, "signs": 3, "situations": 3, "vehicles": 2, "laws": 2, "firstaid": 1 },
+  "domainPoints": { "rules": 2, "safe": 2, "signs": 1, "situations": 4, "vehicles": 1, "laws": 2, "firstaid": 1 },
+  "domainTopics": {
+    "rules": ["general", "priority", "overtaking", "parking", "lights", "motorway", "crossings", "speed", "fitness", "vulnerable"],
+    "safe": ["safe"],
+    "signs": ["signs"],
+    "situations": ["situations"],
+    "vehicles": ["documents", "vehicle"],
+    "laws": ["points", "accident"],
+    "firstaid": ["firstaid"]
+  }
+}

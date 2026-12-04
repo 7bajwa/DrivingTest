@@ -1,6 +1,6 @@
 # DrivingTest
 
-Czech driving-licence (group B) trainer: **Learn** (rules, road signs, Anki-style question trainer, 3D explainers) and **Test** (50-question mock theory exams, practical decision scenarios in 3D / VR). English + Czech UI. Static site – no build step.
+Czech driving-licence (group B) trainer: **Learn** (rules, road signs, Anki-style question trainer with explanations, video situations, Czech keywords, 3D explainers) and **Test** (mock theory exams, practical decision scenarios in 3D / VR). English, Czech or both at once (header toggles). Static site – no build step.
 
 Live: https://7bajwa.github.io/DrivingTest/
 
@@ -26,31 +26,29 @@ python -m http.server 8000
 | `index.html`, `css/`, `js/` | the app (vanilla JS modules, hash routing, three.js vendored in `vendor/`) |
 | `js/views/` | one file per screen |
 | `js/scene3d.js`, `js/lessons.js`, `js/scenarios.js`, `js/vr.js` | 3D traffic kit, explainer lessons, practical scenarios, WebXR layer |
-| `data/*.json` | question bank, signs, rules chapters, mock exams |
+| `data/*.json` | question bank (`etest*.json`), signs, rules chapters, mock exams |
 | `img/` | optimised question pictures and sign images |
-| `tools/` | Python scripts that regenerate `data/` and `img/` from the Anki decks |
+| `tools/` | Python scripts that regenerate `data/` and `img/` |
 
 ## Regenerating the data
 
 ```
-python tools/build_data.py <unzipped questions.apkg> <unzipped signs.apkg> <final_deck.csv>
-python tools/build_mocks.py
-```
-
-## E-test (official question gazette)
-
-Separate section under Learn and Test, built from the IS eTesty “Věstník dopravy” export of 8 October 2026 (470 pages, 1141 questions):
-
-```
 python -X utf8 tools/build_etest.py <path-to-the-gazette.pdf>     # needs PyMuPDF + Pillow
+python -X utf8 tools/build_mocks.py                               # ready-made mocks, tricky set, rule-chapter topics
+python -X utf8 tools/build_signs.py <unzipped signs.apkg>
 ```
 
-* `data/etest.json` – official Czech text in PDF order (serial `n`, RP id, PDF page, chapter, points, answer from the gazette's answer key). The script fails if a question, answer, picture, video or word is lost.
+## Question bank (official gazette)
+
+Built from the IS eTesty “Věstník dopravy” export of 8 October 2026 (470 pages, 1141 questions; the 5 practice-test items are not shown in the app).
+
+* `data/etest.json` – official Czech text in source order (serial `n`, RP id, page, chapter, points, answer from the answer key). The script fails if a question, answer, picture, video or word is lost.
 * `data/etest.en.json` – English machine translation, not reviewed; “viewpoint vehicle” = the one you look out from.
+* `data/etest.explain.json` – explanations as `{ "<n>": [en, cs] }`, AI-written from the rules chapters and Czech law, not reviewed by an instructor. Open points are listed in `docs/etest-explain-flags.md`.
 * `data/etest.words.json` – hand-picked Czech keywords as `[word, English, regex]`.
 * `docs/etest-check.md`, `docs/etest-questions.csv` – for checking the import; `etest/pdf/` holds the gazette in compressed 10-page slices.
 * Videos are not copied (about 1.3 GB): the app plays them from `etesty.md.gov.cz` (URLs in `tools/etest_videos.json`), so they break if the ministry moves them.
-* Random mocks follow the official mix; chapter 1 (practice test) is excluded.
+* Random and ready-made mocks follow the official mix (rules 10×2, safe 4×2, signs 3×1, situations 3×4, vehicles 2×1, laws 2×2, first aid 1×1 per 25 questions; pass at 86 %). Rule-chapter topics and the “tricky” set are keyword-based (approximate).
 * Pictures and PDF slices are the ministry's material (photos are marked © Česká republika – Ministerstvo dopravy); no reuse licence is stated – ask `posta@md.gov.cz`.
 
 ## Adding another country later
@@ -63,8 +61,6 @@ Content is per-country JSON (`data/`). A region switch (the `🇨🇿 CZ` chip i
 * Progress (spaced-repetition state, exam history, language) is stored in the browser's `localStorage`.
 * VR: open the site in a WebXR browser (Meta Quest Browser etc.); an *Enter VR* button appears on practical scenarios. Select answers with the controller trigger or by looking at an answer for ~2 s. Not yet tested on real hardware.
 
-## Data notes / known limits
+## Research
 
-* **Question bank**: 883 English questions (community translation of the official Czech bank, from the Anki deck in the parent project), matched to 20 generated mock exams of two 25-question papers each (official domain mix and point weights: 10×2, 4×2, 3×1, 3×4, 2×1, 2×2, 1×1; pass at 86 %). Topic → domain mapping is keyword-based (approximate). A few bank answers are outdated vs. current law (e.g. expressway limit is 110 km/h; car ≤ 3.5 t outside town is 90 km/h) – rules chapters follow the law.
-* **Czech question text**: a machine back-translation of the English questions (`data/questions.cs.json`) – wording differs from the official exam. The official Czech wording is in the separate E-test section above; to replace this translation, keep the format `{ "<question n>": { "q": "...", "o": ["...","...","..."] } }` with options in the English order (correct one at the same index).
-* Research notes (exam format, mock-exam sites, tricky themes, practical-exam failure reasons): `docs/research/`.
+Notes on the exam format, mock-exam sites, tricky themes and practical-exam failure reasons: `docs/research/`.

@@ -1,11 +1,19 @@
 import { store } from './store.js';
 
+// `lang` is the language of the interface; with `both` on, questions and explanations show the other one too.
 let lang = store.get('lang', null) || ((navigator.language || '').toLowerCase().startsWith('cs') ? 'cs' : 'en');
+let both = store.get('both', false) === true;
+const other = (l) => (l === 'cs' ? 'en' : 'cs');
 
 export const getLang = () => lang;
-export function setLang(l) {
-  lang = l === 'cs' ? 'cs' : 'en';
-  store.set('lang', lang);
+export const isBoth = () => both;
+export const langOn = (l) => both || l === lang;
+/** header buttons: each language is a toggle, at least one stays on */
+export function toggleLang(l) {
+  if (both) { both = false; lang = other(l); }
+  else if (l !== lang) both = true;
+  else return;
+  store.set('lang', lang); store.set('both', both);
   document.documentElement.lang = lang;
   window.dispatchEvent(new Event('langchange'));
 }

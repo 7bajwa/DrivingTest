@@ -62,7 +62,7 @@ export default async function mount(el, [id, slideStr]) {
     const go = (n) => { slide = n; history.replaceState(null, '', `#/learn/rules/${id}/${n}`); deck(); window.scrollTo(0, 0); };
     el.querySelectorAll('[data-nav]').forEach((b) => b.onclick = () => go(slide + Number(b.dataset.nav)));
     el.querySelectorAll('[data-go]').forEach((b) => b.onclick = () => go(Number(b.dataset.go)));
-    el.querySelector('[data-practice]')?.addEventListener('click', () => { store.set('studyTopic', TOPICS[id] ? id : (id === 'priority' ? 'priority' : 'all')); location.hash = '#/learn/study'; });
+    el.querySelector('[data-practice]')?.addEventListener('click', () => { store.set('estudyTopic', TOPICS[id] ? id : 'all'); location.hash = '#/learn/study'; });
     // keyboard + swipe
     const key = (e) => { if (e.key === 'ArrowRight' && slide < sl.length - 1) go(slide + 1); if (e.key === 'ArrowLeft' && slide > 0) go(slide - 1); };
     let x0 = null;

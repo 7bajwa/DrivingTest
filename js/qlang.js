@@ -1,17 +1,11 @@
-// Question text in the current UI language. Czech originals come from data/questions.cs.json (keyed by question number).
-import { getLang, esc } from './i18n.js';
+// Question rendering in the header language(s): official Czech (q.cz), English translation (q.q / q.o), explanations.
+import { getLang, isBoth, langOn, tx, esc } from './i18n.js';
 import { loadOpt } from './data.js';
 
-let cs = null;
-export async function ensureLang() {
-  if (getLang() === 'cs' && cs === null) cs = (await loadOpt('questions.cs')) || {};
-}
-export function qv(q) {
-  // e-test questions carry the official Czech text themselves (q.cz); their q.n numbers are a separate series
-  const c = getLang() !== 'cs' ? null : q.cz || (cs ? cs[q.n] : null);
-  return c ? { q: c.q, o: c.o, cs: true } : { q: q.q, o: q.o, cs: false };
-}
-export const hasCs = () => cs && Object.keys(cs).length > 0;
+/** question text in the interface language */
+export const qv = (q) => (getLang() === 'cs' ? q.cz : { q: q.q, o: q.o });
+const alt = (q) => (getLang() === 'cs' ? { q: q.q, o: q.o, lang: 'en' } : { ...q.cz, lang: 'cs' });
+const bi = (main, second, lang) => esc(main) + (isBoth() && second && second !== main ? `<span class="altsub" lang="${lang}">${esc(second)}</span>` : '');
 
 /** deterministic-ish shuffle of option indexes; returns array of original indexes */
 export function perm(n, rnd = Math.random) {
@@ -20,32 +14,43 @@ export function perm(n, rnd = Math.random) {
   return a;
 }
 export const imgTag = (q) => {
-  const src = q.src || (q.img ? `img/q/${q.img}` : '');
-  if (q.v) return `<video class="qimg qvid" controls playsinline muted preload="none" poster="${src}" src="${q.v}"></video><a class="vlink muted" href="${q.vp}" target="_blank" rel="noopener">▶ etesty.md.gov.cz</a>`;
-  return src ? `<img class="qimg" loading="lazy" src="${src}" alt="">` : '';
+  if (q.v) return `<video class="qimg qvid" controls playsinline muted preload="none" poster="${q.src || ''}" src="${q.v}"></video><a class="vlink muted" href="${q.vp}" target="_blank" rel="noopener">▶ etesty.md.gov.cz</a>`;
+  return q.src ? `<img class="qimg" loading="lazy" src="${q.src}" alt="">` : '';
 };
-// `learn` adds the keyword highlights and, in English, the Czech original underneath (e-test only)
-const czLine = (q, s) => `<span class="czsub" lang="cs">${q.mark(s)}</span>`;
-const bi = (q, v, main, czText, learn) => (!learn || !q.cz ? esc(main) : v.cs ? q.mark(main) : esc(main) + (czText ? czLine(q, czText) : ''));
-export const qText = (q, v, learn) => `<div class="qtext">${bi(q, v, v.q, q.cz?.q, learn)}</div>`;
-export const optText = (q, v, i, learn) => `<span class="otext">${q.oi ? `<img class="optimg" loading="lazy" src="${q.oi[i]}" alt="">` : ''}${bi(q, v, v.o[i], q.cz?.o[i], learn)}</span>`;
-/** puts the question's Czech keywords beside it; `folded` keeps them closed (during a mock exam) */
-export const withKw = (q, html, folded) => (!q.cz || !q.kws.length ? html : `<div class="qkw"><div class="qmain">${html}</div>
-  <aside class="kw"><details ${folded ? '' : 'open'}><summary>🔑 ${getLang() === 'cs' ? 'Klíčová slova' : 'Czech keywords'} (${q.kws.length})</summary>
-  <dl>${q.kws.map((w) => `<dt lang="cs">${esc(w.cs)}</dt><dd lang="en">${esc(w.en)}</dd>`).join('')}</dl></details></aside></div>`);
-/** like innerHTML =, but a video that is on screen both before and after keeps its position */
+export const qText = (q) => { const a = alt(q); return `<div class="qtext">${bi(qv(q).q, a.q, a.lang)}</div>`; };
+export const optText = (q, i) => { const a = alt(q); return `<span class="otext">${q.oi ? `<img class="optimg" loading="lazy" src="${q.oi[i]}" alt="">` : ''}<span>${bi(qv(q).o[i], a.o[i], a.lang)}</span></span>`; };
+/** option list container; picture answers sit side by side */
+export const optsBox = (q, html) => `<div class="opts${q.oi ? ' pics' : ''}">${html}</div>`;
+/** puts the question's Czech keywords beside it, closed until asked for */
+export const withKw = (q, html) => (!q.kws.length ? html : `<div class="qkw"><div class="qmain">${html}</div>
+  <aside class="kw"><details data-n="${q.n}"><summary>🔑 ${esc(tx('Keywords', 'Slovíčka'))} (${q.kws.length})</summary>
+  <dl>${q.kws.map((w) => `<dt lang="cs">${esc(w.cs)}</dt>${langOn('en') ? `<dd lang="en">${esc(w.en)}</dd>` : ''}`).join('')}</dl></details></aside></div>`);
+
+export const whyBox = (q) => `<div class="why"><button class="btn sm" data-explain="${q.n}" aria-expanded="false">💡 ${esc(tx('Show explanation', 'Ukázat vysvětlení'))}</button><div class="explain" hidden></div></div>`;
+export async function openWhy(btn) {
+  btn.setAttribute('aria-expanded', 'true');
+  const x = (await loadOpt('etest.explain'))?.[btn.dataset.explain]; // [en, cs]
+  if (btn.getAttribute('aria-expanded') !== 'true') return;
+  const box = btn.nextElementSibling, [main, second, lang] = getLang() === 'cs' ? [x?.[1], x?.[0], 'en'] : [x?.[0], x?.[1], 'cs'];
+  box.innerHTML = x ? bi(main, second, lang) : esc(tx('The explanation could not be loaded.', 'Vysvětlení se nepodařilo načíst.'));
+  box.hidden = false;
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-explain]');
+  if (!b) return;
+  if (b.getAttribute('aria-expanded') !== 'true') return void openWhy(b);
+  b.setAttribute('aria-expanded', 'false'); b.nextElementSibling.hidden = true;
+});
+
+/** like innerHTML =, but for the same question a video keeps its position and open panels stay open */
 export function setHtml(el, html) {
   const old = el.querySelector('video'), playing = old && !old.paused;
+  const kw = el.querySelector('.kw details[open]')?.dataset.n;
+  const why = el.querySelector('[data-explain][aria-expanded=true]')?.dataset.explain;
   el.innerHTML = html;
   const nu = el.querySelector('video');
   if (old && nu && old.getAttribute('src') === nu.getAttribute('src')) { nu.replaceWith(old); if (playing) old.play().catch(() => {}); }
+  if (kw) { const d = el.querySelector(`.kw details[data-n="${kw}"]`); if (d) d.open = true; }
+  if (why) { const b = el.querySelector(`[data-explain="${why}"]`); if (b) openWhy(b); }
 }
 export { esc };
-
-/** shown in Czech mode while questions.cs.json is missing: the exam questions are English-only for now */
-export const csBanner = () => {
-  if (getLang() !== 'cs') return '';
-  return hasCs()
-    ? '<p class="muted" style="font-size:.85rem;margin:6px 0">ℹ️ České znění otázek je zpětný překlad z angličtiny – může se lišit od oficiálního znění u zkoušky.</p>'
-    : '<div class="tip" style="margin:10px 0">ℹ️ Rozhraní, pravidla, značky a scénáře jsou česky. Testové otázky jsou zatím jen anglicky.</div>';
-};

@@ -1,12 +1,12 @@
 import { tx, esc } from '../i18n.js';
 import { store } from '../store.js';
-import { load } from '../data.js';
+import { loadEtest } from '../etest.js';
 
 export default async function mount(el) {
-  const qs = await load('questions');
-  const srs = store.get('srs', {});
+  const { qs } = await loadEtest();
+  const srs = store.get('esrs', {});
   const seen = Object.keys(srs).length;
-  const hist = store.get('exams', []);
+  const hist = store.get('exams', []).filter((h) => String(h.key).startsWith('etest'));
   const last = hist[hist.length - 1];
   const best = hist.reduce((m, h) => Math.max(m, h.pct), 0);
   el.innerHTML = `

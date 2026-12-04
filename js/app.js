@@ -1,4 +1,4 @@
-import { getLang, setLang, tx, esc } from './i18n.js';
+import { langOn, toggleLang, tx, esc } from './i18n.js';
 
 const $ = (s) => document.querySelector(s);
 const app = $('#app');
@@ -10,9 +10,7 @@ const ROUTES = [
   [/^\/learn\/rules(?:\/([a-z]+))?(?:\/(\d+))?$/, () => import('./views/rules.js')],
   [/^\/learn\/signs$/, () => import('./views/signs.js')],
   [/^\/learn\/(study|browse)$/, () => import('./views/study.js')],
-  [/^\/learn\/etest\/(study|browse)$/, () => import('./views/study.js')],
-  [/^\/learn\/etest(?:\/(words))?$/, () => import('./views/etest.js')],
-  [/^\/test\/etest()$/, () => import('./views/etest.js')],
+  [/^\/learn\/words$/, () => import('./views/words.js')],
   [/^\/learn\/tricky$/, () => import('./views/tricky.js')],
   [/^\/learn\/3d(?:\/([a-z0-9-]+))?$/, () => import('./views/explainer.js')],
   [/^\/test$/, () => import('./views/test.js')],
@@ -31,14 +29,15 @@ function renderNav(path) {
     ['#/test', tx('Test', 'Zkouška'), /^\/test/],
   ];
   $('#nav').innerHTML = items.map(([h, l, rx]) => `<a href="${h}" class="${rx.test(path) ? 'on' : ''}">${esc(l)}</a>`).join('');
-  document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === getLang())));
+  document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(langOn(b.dataset.lang))));
   $('#foot').innerHTML = esc(tx(
-    'DrivingTest · Czech Republic edition · Study aid only – the official rules and exam apply. Question bank: community translation of the official Czech exam questions.',
-    'DrivingTest · verze pro Českou republiku · Pouze studijní pomůcka – platí oficiální předpisy a zkouška. Testové otázky: komunitní překlad oficiálních českých zkušebních otázek.'));
+    'DrivingTest · Czech Republic edition · Study aid only – the official rules and exam apply. Questions: official Czech question bank (8 October 2026). The English translation and the explanations are unofficial and AI-written.',
+    'DrivingTest · verze pro Českou republiku · Pouze studijní pomůcka – platí oficiální předpisy a zkouška. Otázky: oficiální česká databáze otázek (8. 10. 2026). Anglický překlad a vysvětlení jsou neoficiální, vytvořené umělou inteligencí.'));
 }
 
 async function route() {
   const path = location.hash.replace(/^#/, '') || '/';
+  if (/^\/(learn|test)\/etest/.test(path)) return void location.replace(`#/${path.split('/')[1]}`); // old bookmarks
   const my = ++token;
   try { current?.cleanup?.(); } catch (e) { console.warn(e); }
   current = null;
@@ -62,7 +61,7 @@ async function route() {
   app.innerHTML = `<div class="card"><h2>404</h2><a class="btn" href="#/">${esc(tx('Home', 'Domů'))}</a></div>`;
 }
 
-document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => toggleLang(b.dataset.lang)));
 window.addEventListener('langchange', () => {
   const path = location.hash.replace(/^#/, '') || '/';
   renderNav(path);

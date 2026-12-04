@@ -1,7 +1,8 @@
 // Lazy JSON loader with cache. Files live in /data.
 const cache = {};
-const V = '1';
-export const load = (name) => (cache[name] ??= fetch(`data/${name}.json?v=${V}`).then((r) => { if (!r.ok) throw new Error(name); return r.json(); }));
+const V = '2';
+export const load = (name) => (cache[name] ??= fetch(`data/${name}.json?v=${V}`).then((r) => { if (!r.ok) throw new Error(name); return r.json(); })
+  .catch((e) => { delete cache[name]; throw e; })); // a failed fetch can be retried
 export const loadOpt = (name) => load(name).catch(() => null);
 
 export const TOPICS = {
